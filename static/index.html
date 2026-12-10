@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoadSafe Insights — Traffic Accident Severity Studio</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">RS</div>
+        <div>
+          <h1>RoadSafe Insights</h1>
+          <p>Traffic Accident Severity Mining &amp; Interactive Risk Model</p>
+        </div>
+      </div>
+      <div class="status-pill" id="modelStatusPill">
+        <span class="dot"></span>
+        <span id="modelStatusText">Connecting model...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-banner">
+      <div class="hero-copy">
+        <span class="eyebrow">Data Mining &amp; Predictive Modeling</span>
+        <h2>Understand what turns a minor collision into a serious or fatal crash.</h2>
+        <p id="heroSubtitle">
+          Trained in memory on 12,316 real-world police accident records (zero dataset files saved on your laptop).
+          Test scenarios in plain English, inspect why the model predicts a risk level, and explore the mined factors.
+        </p>
+      </div>
+      <div class="hero-stats" id="heroStats"></div>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="Workspace views">
+      <button class="tab active" data-tab="studio" role="tab" aria-selected="true">
+        1. Scenario Risk Checker
+      </button>
+      <button class="tab" data-tab="insights" role="tab" aria-selected="false">
+        2. Mined Severity Factors
+      </button>
+      <button class="tab" data-tab="performance" role="tab" aria-selected="false">
+        3. Check Model Accuracy
+      </button>
+    </nav>
+
+    <!-- TAB 1: SCENARIO RISK CHECKER -->
+    <section id="tab-studio" class="tab-panel active">
+      <div class="card preset-strip">
+        <div class="section-head">
+          <div>
+            <h3>Try a Real-World Scenario</h3>
+            <p class="muted">Pick a typical situation below to pre-fill the controls, or customize every detail yourself.</p>
+          </div>
+          <button class="btn btn-ghost" id="resetDefaultBtn" type="button">Reset to Typical Baseline</button>
+        </div>
+        <div class="preset-grid" id="presetGrid"></div>
+      </div>
+
+      <div class="studio-layout">
+        <form id="scenarioForm" class="scenario-form">
+          <div id="primaryGroupsContainer"></div>
+
+          <details class="card advanced-details">
+            <summary>
+              <span>Additional Road, Vehicle &amp; Casualty Details (Optional)</span>
+              <span class="muted small">Defaults to most common baseline values</span>
+            </summary>
+            <div id="secondaryGroupsContainer" class="secondary-grid"></div>
+          </details>
+        </form>
+
+        <aside class="prediction-sidebar">
+          <div class="card result-card" id="resultCard">
+            <div class="result-header">
+              <div>
+                <span class="eyebrow">Live Model Assessment</span>
+                <h3 id="predictedLabel">Analyzing...</h3>
+              </div>
+              <span class="risk-badge" id="riskBadge">—</span>
+            </div>
+
+            <p class="risk-summary" id="riskSummary"></p>
+
+            <div class="severe-gauge">
+              <div class="gauge-row">
+                <span>Combined Serious / Fatal Risk</span>
+                <strong id="severeRiskValue">0%</strong>
+              </div>
+              <div class="gauge-track">
+                <div class="gauge-fill" id="severeGaugeFill"></div>
+                <div class="baseline-marker" id="baselineMarker" title="Historical dataset baseline"></div>
+              </div>
+              <div class="gauge-caption" id="baselineComparisonText"></div>
+            </div>
+
+            <div class="prob-list" id="probList"></div>
+
+            <div class="drivers-section">
+              <h4>Why the model predicted this</h4>
+              <p class="muted small">Impact of your chosen conditions compared against a typical crash baseline:</p>
+              <div id="driversList" class="drivers-list"></div>
+            </div>
+
+            <div class="compare-actions">
+              <button type="button" class="btn btn-secondary" id="pinScenarioBtn">
+                Pin as Scenario A (Compare)
+              </button>
+              <button type="button" class="btn btn-primary" id="runCompareBtn" disabled>
+                Compare Current vs Pinned
+              </button>
+            </div>
+
+            <div id="compareResultBox" class="compare-box hidden"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: MINED SEVERITY FACTORS -->
+    <section id="tab-insights" class="tab-panel">
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h3>Key Findings Mined from Accident Records</h3>
+            <p class="muted">Patterns automatically discovered using Cramér's V association, Mutual Information, and model permutation importance.</p>
+          </div>
+        </div>
+        <ul class="findings-list" id="keyFindingsList"></ul>
+      </div>
+
+      <div class="insights-grid">
+        <div class="card">
+          <h3>Top Factors Associated with Severity</h3>
+          <p class="muted small">Click any factor to inspect its category-by-category risk breakdown on the right.</p>
+          <div id="factorRankingsList" class="rankings-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h3 id="selectedFactorTitle">Factor Risk Breakdown</h3>
+              <p class="muted small" id="selectedFactorSubtitle">Severe/Fatal injury rate and risk lift relative to dataset baseline.</p>
+            </div>
+          </div>
+          <div id="factorBreakdownTable"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>High-Risk Condition Combinations</h3>
+        <p class="muted small">Two-factor combinations with at least 40 recorded accidents showing the highest severe/fatal risk multiplier.</p>
+        <div class="combo-grid" id="highRiskCombosGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: CHECK MODEL PERFORMANCE -->
+    <section id="tab-performance" class="tab-panel">
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h3>Model Comparison (Held-Out 20% Test Set)</h3>
+            <p class="muted">Because Fatal and Serious crashes are minority classes, models are compared on Macro F1, Balanced Accuracy, and ROC-AUC—not raw accuracy alone.</p>
+          </div>
+        </div>
+        <div class="table-wrap" id="modelComparisonTable"></div>
+      </div>
+
+      <div class="insights-grid">
+        <div class="card">
+          <h3>Per-Class Performance (Selected Model)</h3>
+          <p class="muted small" id="selectedModelSummary"></p>
+          <div class="table-wrap" id="perClassTable"></div>
+        </div>
+
+        <div class="card">
+          <h3>Confusion Matrix</h3>
+          <p class="muted small">Rows show actual recorded outcomes; columns show what our model predicted.</p>
+          <div class="table-wrap" id="confusionMatrixTable"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h3>Live Model Check on Unseen Test Cases</h3>
+            <p class="muted">Run our live connected model against real held-out accident scenarios and load any case into the Studio to inspect its drivers.</p>
+          </div>
+          <button type="button" class="btn btn-primary" id="runSampleChecksBtn">Run Live Check</button>
+        </div>
+        <div id="sampleChecksGrid" class="sample-grid">
+          <p class="muted">Click "Run Live Check" to test the model on unseen scenarios right now.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>RoadSafe Insights · Powered by scikit-learn &amp; FastAPI</span>
+    <span>Dataset streamed in RAM during training — no raw CSV stored locally.</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

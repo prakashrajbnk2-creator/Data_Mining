@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Self-Learning and Teamwork Report — Data Mining & Data Warehousing (BCI24505D)</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 16mm 15mm 16mm 15mm;
+    @bottom-right {
+      content: counter(page);
+      font-family: "Times New Roman", Times, serif;
+      font-size: 9.5pt;
+      color: #333;
+    }
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 10.5pt;
+    line-height: 1.38;
+    color: #111;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+  }
+  .page {
+    page-break-after: always;
+    position: relative;
+  }
+  .page:last-child {
+    page-break-after: auto;
+  }
+  .page-frame {
+    border: 1.2px solid #222;
+    padding: 14px 18px;
+    min-height: 256mm;
+  }
+  .cover-frame {
+    border: 1.4px solid #222;
+    padding: 24px 22px;
+    min-height: 258mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+  }
+  .inst-banner {
+    border-bottom: 1.5px solid #1e3a8a;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .inst-banner .title {
+    font-size: 14pt;
+    font-weight: bold;
+    color: #1e3a8a;
+    letter-spacing: 0.3px;
+  }
+  .inst-banner .sub {
+    font-size: 8pt;
+    color: #222;
+    font-weight: bold;
+  }
+  .inst-banner .dept {
+    font-size: 11.5pt;
+    font-weight: bold;
+    color: #b91c1c;
+    margin-top: 2px;
+  }
+  .inst-banner .contact {
+    font-size: 8pt;
+    color: #1e3a8a;
+    margin-top: 2px;
+  }
+  h1, h2, h3 {
+    margin: 0 0 6px 0;
+  }
+  .sec-heading {
+    font-size: 14pt;
+    font-weight: bold;
+    margin-top: 6px;
+    margin-bottom: 8px;
+    color: #000;
+  }
+  .sub-heading {
+    font-size: 11.5pt;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px 0 6px 0;
+    text-transform: uppercase;
+  }
+  .sub-heading-left {
+    font-size: 11.5pt;
+    font-weight: bold;
+    margin: 10px 0 6px 0;
+  }
+  p {
+    margin: 0 0 8px 0;
+    text-align: justify;
+  }
+  ul, ol {
+    margin: 4px 0 8px 20px;
+    padding: 0;
+  }
+  li {
+    margin-bottom: 3px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6px 0 10px 0;
+    font-size: 9.5pt;
+  }
+  th, td {
+    border: 1px solid #222;
+    padding: 5px 7px;
+    vertical-align: top;
+    text-align: left;
+  }
+  th {
+    background-color: #e8f0fe;
+    font-weight: bold;
+  }
+  .center {
+    text-align: center;
+  }
+  .bold {
+    font-weight: bold;
+  }
+  .blue {
+    color: #0000cc;
+  }
+  .red {
+    color: #b91c1c;
+  }
+  .placeholder {
+    background: #fef9c3;
+    padding: 1px 4px;
+    border: 1px dashed #ca8a04;
+    font-weight: bold;
+  }
+  .table-compact th, .table-compact td {
+    padding: 3.5px 5.5px;
+    font-size: 8.8pt;
+    line-height: 1.28;
+  }
+  .log-table th, .log-table td {
+    padding: 3px 5px;
+    font-size: 8.6pt;
+    line-height: 1.25;
+  }
+  .cert-box {
+    border: 1.4px solid #222;
+    padding: 28px 26px;
+    min-height: 256mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .code-block {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 7.8pt;
+    line-height: 1.28;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    padding: 7px 9px;
+    white-space: pre-wrap;
+    margin: 5px 0 8px 0;
+  }
+  .plot-wrap {
+    text-align: center;
+    margin: 8px 0 10px 0;
+  }
+  .plot-wrap img {
+    max-width: 96%;
+    border: 1px solid #cbd5e1;
+  }
+  .plot-caption {
+    font-size: 8.5pt;
+    font-style: italic;
+    color: #334155;
+    margin-top: 3px;
+  }
+  .avoid-break {
+    page-break-inside: avoid;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: COVER PAGE ==================== -->
+<div class="page">
+  <div class="cover-frame">
+    <div>
+      <div style="font-size: 16pt; font-weight: bold; letter-spacing: 0.4px;">VISVESVARAYA TECHNOLOGICAL UNIVERSITY</div>
+      <div style="font-size: 13pt; font-weight: bold; margin-top: 3px;">“Jnana Sangama”, Belagavi, Karnataka, INDIA</div>
+      <div style="margin: 18px auto 14px auto; width: 76px; height: 76px; border: 2px solid #7f1d1d; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 10pt; color: #7f1d1d;">
+        VTU<br>BELAGAVI
+      </div>
+    </div>
+
+    <div>
+      <div style="font-size: 20pt; font-weight: bold;">Self-Learning and Teamwork Report</div>
+      <div style="font-size: 15pt; font-weight: bold; margin: 6px 0;">of</div>
+      <div style="font-size: 17pt; font-weight: bold;">Data Mining &amp; Data Warehousing (BCI24505D)</div>
+      <div style="font-size: 11.5pt; font-style: italic; font-weight: bold; margin-top: 14px;">
+        Submitted in partial fulfillment of the requirement for the award of the degree of
+      </div>
+      <div class="blue" style="font-size: 13.5pt; font-weight: bold; margin-top: 14px;">Bachelor of Engineering</div>
+      <div class="blue" style="font-size: 13.5pt; font-weight: bold;">in</div>
+      <div class="blue" style="font-size: 13.5pt; font-weight: bold;">Computer Science and Engineering (AI &amp; ML)</div>
+
+      <div style="margin-top: 18px; font-size: 11pt; font-weight: bold; color: #1e293b;">
+        Case Study / Mini-Project Title:<br>
+        <span style="color: #0f172a; font-size: 12pt;">Traffic Accident Severity Analysis &amp; Risk Prediction Studio (RoadSafe Insights)</span>
+      </div>
+
+      <div class="red" style="font-size: 12.5pt; font-weight: bold; margin-top: 20px;">Submitted by</div>
+      <div class="blue" style="font-size: 12.5pt; font-weight: bold; margin-top: 10px;">
+        <span class="placeholder">&lt;Name of the Student&gt;</span> &nbsp;&nbsp;&nbsp;&nbsp; <span class="placeholder">&lt;USN of the Student&gt;</span>
+      </div>
+    </div>
+
+    <div>
+      <div style="margin: 8px auto 10px auto; width: 92px; height: 48px; border: 1.5px solid #1e3a8a; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 9pt; color: #1e3a8a;">
+        GLOBAL ACADEMY<br>OF TECHNOLOGY
+      </div>
+      <div class="blue" style="font-size: 12pt; font-weight: bold;">Department of Computer Science and Engineering (AI &amp; ML)</div>
+      <div style="font-size: 15pt; font-weight: bold; margin-top: 4px;">GLOBAL ACADEMY OF TECHNOLOGY</div>
+      <div style="font-size: 9.2pt; font-weight: bold; margin-top: 2px;">
+        (An Autonomous Institute Affiliated to VTU Belagavi, Approved by AICTE, New Delhi, &amp; Accredited by NAAC ‘A’ Grade)
+      </div>
+      <div style="font-size: 9.8pt; font-weight: bold; margin-top: 3px;">
+        Ideal Homes Township, Rajarajeshwari Nagar, Bengaluru 560098
+      </div>
+      <div style="font-size: 10.5pt; font-weight: bold; margin-top: 4px;">2026–2027</div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 2: VISION, MISSION, PEOs, PSOs ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="inst-banner">
+      <div class="title">GLOBAL ACADEMY OF TECHNOLOGY</div>
+      <div class="sub">(Autonomous) Approved by AICTE, New Delhi, Affiliated to VTU &bull; Ideal Homes Township, Rajarajeshwari Nagar, Bengaluru - 560098</div>
+      <div class="dept">Department of CSE (AI &amp; ML)</div>
+      <div class="contact">+91 80 28603158 (Ext - 306) &nbsp;|&nbsp; hodcseaiml@gat.ac.in &nbsp;|&nbsp; www.gat.ac.in &nbsp;|&nbsp; NAAC ‘A’ Grade</div>
+    </div>
+
+    <div class="sub-heading">INSTITUTE VISION</div>
+    <p style="text-align: left;">Become a premier institution imparting quality education in engineering and management to meet the changing needs of society.</p>
+
+    <div class="sub-heading">INSTITUTE MISSION</div>
+    <table>
+      <tr><td class="center bold" style="width: 10%;">M1</td><td>Create environment conducive for continuous learning through quality teaching and learning processes supported by modern infrastructure.</td></tr>
+      <tr><td class="center bold">M2</td><td>Promote research and innovation through collaboration with industries.</td></tr>
+      <tr><td class="center bold">M3</td><td>Inculcate ethical values and environmental consciousness through holistic education programs.</td></tr>
+    </table>
+
+    <div class="sub-heading">DEPARTMENT VISION</div>
+    <p style="text-align: left;">To become a leading hub of excellence in education, research in the field of Computer Science and Engineering providing AI-driven solutions with holistic development for the needs of the Society.</p>
+
+    <div class="sub-heading">DEPARTMENT MISSION</div>
+    <table>
+      <tr><td class="center bold" style="width: 10%;">M1</td><td>To provide aspiring engineers for industry and academia by offering excellent education in emerging AI techniques.</td></tr>
+      <tr><td class="center bold">M2</td><td>To equip value-added technical and research-oriented education by satisfying societal needs.</td></tr>
+      <tr><td class="center bold">M3</td><td>To educate with professional integrity values and ethics for the environment awareness.</td></tr>
+    </table>
+
+    <div class="sub-heading">PROGRAM EDUCATIONAL OBJECTIVES (PEO’s)</div>
+    <table>
+      <tr><td class="center bold" style="width: 12%;">PEO1</td><td>Design and develop innovative intelligent systems for the welfare of the society.</td></tr>
+      <tr><td class="center bold">PEO2</td><td>Engage in lifelong learning process through higher education and to inculcate innovative ideas in research field.</td></tr>
+      <tr><td class="center bold">PEO3</td><td>Lead the IT industry with management and entrepreneurship skills.</td></tr>
+    </table>
+
+    <div class="sub-heading">PROGRAM SPECIFIC OUTCOMES (PSO’s)</div>
+    <table>
+      <tr><td class="center bold" style="width: 12%;">PSO1</td><td>To produce graduates with industry-ready skills with the knowledge of computer science and machine learning technology based to solve real world problems.</td></tr>
+      <tr><td class="center bold">PSO2</td><td>Ability to develop many successful applications and designing efficient algorithms for intelligent systems within the realm of artificial intelligence incorporating in data analytics, natural language processing and IoT.</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== PAGE 3: PROGRAM OUTCOMES ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="inst-banner">
+      <div class="title">GLOBAL ACADEMY OF TECHNOLOGY</div>
+      <div class="sub">(Autonomous) Approved by AICTE, New Delhi, Affiliated to VTU &bull; Ideal Homes Township, Rajarajeshwari Nagar, Bengaluru - 560098</div>
+      <div class="dept">Department of CSE (AI &amp; ML)</div>
+      <div class="contact">+91 80 28603158 (Ext - 306) &nbsp;|&nbsp; hodcseaiml@gat.ac.in &nbsp;|&nbsp; www.gat.ac.in &nbsp;|&nbsp; NAAC ‘A’ Grade</div>
+    </div>
+
+    <div class="sub-heading">PROGRAM OUTCOMES (PO’S)</div>
+    <table class="table-compact">
+      <tr><td class="center bold" style="width: 9%;">PO1</td><td class="bold" style="width: 24%;">Engineering Knowledge</td><td>Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.</td></tr>
+      <tr><td class="center bold">PO2</td><td class="bold">Problem Analysis</td><td>Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.</td></tr>
+      <tr><td class="center bold">PO3</td><td class="bold">Design/Development of Solutions</td><td>Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.</td></tr>
+      <tr><td class="center bold">PO4</td><td class="bold">Conduct Investigations of Complex Problems</td><td>Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.</td></tr>
+      <tr><td class="center bold">PO5</td><td class="bold">Modern Tool Usage</td><td>Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.</td></tr>
+      <tr><td class="center bold">PO6</td><td class="bold">The Engineer And Society</td><td>Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.</td></tr>
+      <tr><td class="center bold">PO7</td><td class="bold">Ethics</td><td>Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.</td></tr>
+      <tr><td class="center bold">PO8</td><td class="bold">Individual and Team Work</td><td>Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.</td></tr>
+      <tr><td class="center bold">PO9</td><td class="bold">Communication</td><td>Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.</td></tr>
+      <tr><td class="center bold">PO10</td><td class="bold">Project Management and Finance</td><td>Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.</td></tr>
+      <tr><td class="center bold">PO11</td><td class="bold">Life-Long Learning</td><td>Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== PAGE 4: COURSE OUTCOMES & ARTICULATION ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="inst-banner">
+      <div class="title">GLOBAL ACADEMY OF TECHNOLOGY</div>
+      <div class="sub">(Autonomous) Approved by AICTE, New Delhi, Affiliated to VTU &bull; Ideal Homes Township, Rajarajeshwari Nagar, Bengaluru - 560098</div>
+      <div class="dept">Department of CSE (AI &amp; ML)</div>
+      <div class="contact">+91 80 28603158 (Ext - 306) &nbsp;|&nbsp; hodcseaiml@gat.ac.in &nbsp;|&nbsp; www.gat.ac.in &nbsp;|&nbsp; NAAC ‘A’ Grade</div>
+    </div>
+
+    <div class="sub-heading" style="text-transform: none; font-size: 12pt;">Course Outcomes</div>
+    <table>
+      <thead>
+        <tr>
+          <th class="center" style="width: 13%;">Course Outcome</th>
+          <th class="center" style="width: 45%;">Description</th>
+          <th class="center" style="width: 18%;">Mapped POs/PSOs</th>
+          <th class="center" style="width: 13%;">Blooms Taxonomy Level</th>
+          <th class="center" style="width: 11%;">No. of Hours</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="center bold">C505D.1</td>
+          <td><i>Apply data warehousing concepts to design multidimensional data models and perform OLAP operations for decision support.</i></td>
+          <td class="center"><i>PO1, PO2, PO11, PSO1, PSO2</i></td>
+          <td class="center"><i>L3</i></td>
+          <td class="center"><i>8</i></td>
+        </tr>
+        <tr>
+          <td class="center bold">C505D.2</td>
+          <td><i>Apply data preprocessing techniques and similarity measures to prepare datasets for effective data mining applications.</i></td>
+          <td class="center"><i>PO1, PO2, PO11, PSO1, PSO2</i></td>
+          <td class="center"><i>L3</i></td>
+          <td class="center"><i>10</i></td>
+        </tr>
+        <tr>
+          <td class="center bold">C505D.3</td>
+          <td><i>Apply classification and association rule mining techniques to discover patterns and support predictive decision-making.</i></td>
+          <td class="center"><i>PO1, PO2, PO3, PO5, PSO1, PSO2</i></td>
+          <td class="center"><i>L3</i></td>
+          <td class="center"><i>16</i></td>
+        </tr>
+        <tr>
+          <td class="center bold">C505D.4</td>
+          <td><i>Apply clustering algorithms to analyze unlabeled datasets and evaluate suitable clustering methods for knowledge discovery.</i></td>
+          <td class="center"><i>PO1, PO2, PO3, PO5, PSO1, PSO2</i></td>
+          <td class="center"><i>L4</i></td>
+          <td class="center"><i>8</i></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading" style="text-transform: none; font-size: 12pt; margin-top: 22px;">CO-PO Articulation Matrix</div>
+    <table class="table-compact center">
+      <thead>
+        <tr>
+          <th>CO/PO</th><th>PO1</th><th>PO2</th><th>PO3</th><th>PO4</th><th>PO5</th><th>PO6</th><th>PO7</th><th>PO8</th><th>PO9</th><th>PO10</th><th>PO11</th><th>PSO1</th><th>PSO2</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="bold">C505D.1</td><td>3</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2</td><td>3</td><td>2</td></tr>
+        <tr><td class="bold">C505D.2</td><td>3</td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>2</td><td>2</td><td>3</td></tr>
+        <tr><td class="bold">C505D.3</td><td>3</td><td>3</td><td>3</td><td></td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td>3</td><td>3</td></tr>
+        <tr><td class="bold">C505D.4</td><td>2</td><td>3</td><td>2</td><td></td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td>2</td><td>3</td></tr>
+        <tr><td class="bold"><i>Average</i></td><td><i>2.75</i></td><td><i>2.75</i></td><td><i>2.5</i></td><td></td><td><i>2.5</i></td><td></td><td></td><td></td><td></td><td></td><td><i>2.0</i></td><td><i>2.5</i></td><td><i>2.75</i></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== PAGE 5: CERTIFICATE ==================== -->
+<div class="page">
+  <div class="cert-box">
+    <div style="text-align: center;">
+      <div style="font-size: 16pt; font-weight: bold;">GLOBAL ACADEMY OF TECHNOLOGY</div>
+      <div style="font-size: 9.5pt; margin-top: 3px;">(An Autonomous Institute Affiliated to VTU Belagavi, Approved by AICTE, New Delhi, &amp; Accredited by NAAC ‘A’ Grade)</div>
+      <div class="blue" style="font-size: 13pt; font-weight: bold; margin-top: 6px;">Department of Computer Science and Engineering (AI &amp; ML)</div>
+      <div style="margin: 14px auto; width: 92px; height: 46px; border: 1.5px solid #1e3a8a; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 8.5pt; color: #1e3a8a;">
+        GLOBAL ACADEMY<br>OF TECHNOLOGY
+      </div>
+      <div class="red" style="font-size: 16pt; font-weight: bold; letter-spacing: 0.8px; margin-top: 10px;">CERTIFICATE</div>
+    </div>
+
+    <div style="font-size: 11pt; line-height: 1.65; text-align: justify;">
+      <p>
+        This is to certify that Mr / Ms. <span class="placeholder">&lt;Name of the Student&gt;</span> bearing USN:
+        <span class="placeholder">&lt;USN of the Student&gt;</span> has successfully completed the Self-Learning and Teamwork Report
+        for the course <b>Data Mining &amp; Data Warehousing (BCI24505D)</b> as part of the Internal Assessment component carrying 20 marks.
+      </p>
+      <p style="margin-top: 12px;">
+        The student has undertaken and completed <b>48 hours</b> of structured self-learning and collaborative activities over a duration
+        of eight weeks, comprising six hours of work per week. The activities included individual study, hands-on practice,
+        teamwork-based tasks, and documentation related to data preprocessing, data mining techniques, data warehouse design, and
+        analytical methods.
+      </p>
+      <p style="margin-top: 12px;">
+        This certificate acknowledges the student's commitment, active participation, and successful fulfillment of all required
+        academic tasks as per the course guidelines.
+      </p>
+
+      <table style="width: 38%; margin-top: 22px;">
+        <tr>
+          <th class="center">Max Marks</th>
+          <th class="center">Marks Obtained</th>
+        </tr>
+        <tr>
+          <td class="center bold" style="height: 36px; vertical-align: middle;">20</td>
+          <td></td>
+        </tr>
+      </table>
+    </div>
+
+    <div style="margin-top: 32px; font-size: 11pt; line-height: 1.45;">
+      <div>__________________________</div>
+      <div class="bold" style="margin-top: 4px;">Dr. Lokanna Kadakolmath</div>
+      <div class="bold">Associate Professor</div>
+      <div class="bold">Dept. of CSE (AI &amp; ML)</div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 6: SECTION 1 & SECTION 2 ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sec-heading">1. Purpose and Learning Objectives</div>
+    <p>
+      The course Data Mining and Data Warehousing provides students with a comprehensive understanding of storing, managing,
+      and analyzing large datasets for effective decision-making. It covers data warehousing concepts such as architecture,
+      ETL processes, and OLAP operations, along with data mining techniques including classification, clustering, association rule
+      mining, and outlier detection. Through theoretical concepts and practical applications, the course develops analytical and
+      technical skills to extract meaningful insights from data, supporting applications in business intelligence, artificial
+      intelligence, and big data analytics.
+    </p>
+
+    <div class="sub-heading-left" style="font-size: 12.5pt; margin-top: 12px;">Learning Objectives</div>
+    <ul>
+      <li>To understand the fundamentals and significance of data warehousing and data mining.</li>
+      <li>To learn data warehouse design and data pre-processing techniques.</li>
+      <li>To explore data mining techniques for classification, clustering, and association analysis.</li>
+      <li>To understand applications of data mining and data warehousing in business intelligence and decision support systems.</li>
+    </ul>
+
+    <div class="sec-heading" style="margin-top: 20px;">2. Summary of Hours</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 32%;">Activity Category</th>
+          <th style="width: 22%;">Hours Completed</th>
+          <th style="width: 46%;">Evidence</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Individual self-learning</td>
+          <td class="center bold">30 Hours</td>
+          <td>Course study notes, scikit-learn / SciPy / FastAPI documentation logs, Python preprocessing &amp; mining scripts (<code>src/data_pipeline.py</code>, <code>src/mining.py</code>), and experiment notes.</td>
+        </tr>
+        <tr>
+          <td>Teamwork / collaborative activity</td>
+          <td class="center bold">18 Hours</td>
+          <td>Weekly coordination discussions, shared Git/workspace code reviews, model-selection review (Macro F1 vs Accuracy), FastAPI + web UI integration, and <code>pytest</code> verification logs.</td>
+        </tr>
+        <tr style="background: #ecfdf5;">
+          <td class="bold">TOTAL (must equal 48 hours)</td>
+          <td class="center bold">48 / 48 Hours</td>
+          <td class="bold">All 8 weeks completed (6 hours/week &times; 8 weeks = 48 hours)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading-left" style="margin-top: 16px;">Mini-Project Alignment Overview</div>
+    <p>
+      To apply the theoretical concepts learned across Weeks 1–7 in a real-world engineering context, our team built
+      <b>RoadSafe Insights — Traffic Accident Analysis &amp; Severity Risk Studio</b>. The system streams the public
+      Road Traffic Accidents (RTA) dataset (12,316 police records, 32 attributes) directly into RAM without storing raw CSV files on disk,
+      executes statistical &amp; model-assisted factor mining, benchmarks three imbalance-aware classifiers, and exposes predictions and
+      risk-driver explanations through an interactive FastAPI web application.
+    </p>
+  </div>
+</div>
+
+<!-- ==================== PAGE 7: SECTION 3 (WEEKS 1-4) ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sec-heading">3. 48-Hour Activity Log</div>
+    <table class="log-table">
+      <thead>
+        <tr>
+          <th class="center" style="width: 7%;">Week</th>
+          <th class="center" style="width: 12%;">Date</th>
+          <th class="center" style="width: 17%;">Topic Covered</th>
+          <th class="center" style="width: 7%;">Hours</th>
+          <th style="width: 57%;">Self-Learning &amp; Teamwork Activities</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Week 1 -->
+        <tr><td rowspan="6" class="center bold">1</td><td rowspan="6" class="center bold">07-09-26<br>to<br>12-09-26</td><td rowspan="6" class="center bold">Introduction to<br>Data<br>Warehousing</td><td class="center">1</td><td>Studied fundamentals of Data Warehousing, OLTP vs OLAP systems, and subject-oriented, integrated, time-variant, non-volatile properties.</td></tr>
+        <tr><td class="center">2</td><td>Reviewed three-tier data warehouse architecture (bottom data sources, middle OLAP server, top BI/analytics client).</td></tr>
+        <tr><td class="center">3</td><td>Explored real-world transport &amp; public-safety data warehousing use cases for road accident analytics.</td></tr>
+        <tr><td class="center">4</td><td>Identified analytical stakeholders (traffic police, urban planners, road safety engineers) and decision-support KPIs.</td></tr>
+        <tr><td class="center">5</td><td>Set up Python 3.14 virtual environment and verified core data packages (<code>pandas</code>, <code>numpy</code>, <code>scikit-learn</code>, <code>scipy</code>).</td></tr>
+        <tr><td class="center">6</td><td>Team discussion: finalized mini-project topic (Traffic Accident Severity Analysis) and agreed on zero-local-CSV in-memory architecture.</td></tr>
+
+        <!-- Week 2 -->
+        <tr><td rowspan="6" class="center bold">2</td><td rowspan="6" class="center bold">14-09-26<br>to<br>19-09-26</td><td rowspan="6" class="center bold">Data<br>Warehouse<br>Design</td><td class="center">1</td><td>Studied dimensional modeling concepts: Fact tables, Dimension tables, Star Schema, Snowflake Schema, and Fact Constellation.</td></tr>
+        <tr><td class="center">2</td><td>Designed conceptual Star Schema for road crashes: Fact_Accident (casualties, vehicles_involved, severity) linked to Time, Road, Weather, Driver, and Vehicle dimensions.</td></tr>
+        <tr><td class="center">3</td><td>Analyzed concept hierarchies (e.g., <code>Hour</code> &rarr; <code>Time_of_day</code> windows; <code>Day_of_week</code> &rarr; <code>Is_weekend</code>).</td></tr>
+        <tr><td class="center">4</td><td>Examined the 32 raw attributes of the Addis Ababa RTA police dataset and categorized them into 5 logical UI/analysis groups.</td></tr>
+        <tr><td class="center">5</td><td>Drafted attribute dictionary documenting numeric vs categorical types, valid ranges, and domain semantics.</td></tr>
+        <tr><td class="center">6</td><td>Team review: validated schema metadata structure (<code>FEATURE_METADATA</code> in <code>src/data_pipeline.py</code>) for consistent reporting and UI rendering.</td></tr>
+
+        <!-- Week 3 -->
+        <tr><td rowspan="6" class="center bold">3</td><td rowspan="6" class="center bold">21-09-26<br>to<br>26-09-26</td><td rowspan="6" class="center bold">ETL Process</td><td class="center">1</td><td>Studied Extraction, Transformation, and Loading (ETL) workflows, data quality profiling, and schema conformance.</td></tr>
+        <tr><td class="center">2</td><td>Implemented HTTPS streaming extractor <code>load_dataset_in_memory()</code> using <code>requests.get()</code> + <code>io.StringIO</code> into Pandas DataFrame.</td></tr>
+        <tr><td class="center">3</td><td>Identified data anomalies: inconsistent missing tokens (<code>na</code>, <code>n/a</code>, <code>NaN</code>), casing mismatch (<code>Fatal injury</code>), and CSV typos (<code>41?100Q</code>, <code>NormalNormal</code>).</td></tr>
+        <tr><td class="center">4</td><td>Built <code>clean_accident_dataframe()</code> to normalize strings, parse <code>Hour</code> from <code>HH:MM:SS</code>, and derive <code>Time_of_day</code> and <code>Is_weekend</code>.</td></tr>
+        <tr><td class="center">5</td><td>Detected and removed target leakage feature <code>Casualty_severity</code> and high-cardinality raw <code>Time</code> string column.</td></tr>
+        <tr><td class="center">6</td><td>Team testing: wrote unit tests in <code>tests/test_app.py</code> verifying cleaning rules and confirming zero CSV/dataset files exist on disk.</td></tr>
+
+        <!-- Week 4 -->
+        <tr><td rowspan="6" class="center bold">4</td><td rowspan="6" class="center bold">28-09-26<br>to<br>03-10-26</td><td rowspan="6" class="center bold">OLAP<br>Operations</td><td class="center">1</td><td>Studied multidimensional OLAP operations: Roll-up, Drill-down, Slice, Dice, and Pivot (Rotate) on data cubes.</td></tr>
+        <tr><td class="center">2</td><td>Performed aggregation analysis on 12,316 records to establish baseline severity distribution (84.56% Slight, 14.15% Serious, 1.28% Fatal).</td></tr>
+        <tr><td class="center">3</td><td>Applied Slice &amp; Dice views across <code>Light_conditions</code>, <code>Time_of_day</code>, and <code>Number_of_vehicles_involved</code> using Pandas groupby crosstabs.</td></tr>
+        <tr><td class="center">4</td><td>Implemented discretization helper <code>_discretize_series()</code> to map continuous/numeric counts into interpretable OLAP/mining bins.</td></tr>
+        <tr><td class="center">5</td><td>Computed category-level Severe/Fatal percentages and Risk Lift multipliers relative to the 15.44% dataset baseline.</td></tr>
+        <tr><td class="center">6</td><td>Team walkthrough: designed the interactive Factor Risk Breakdown table specification so users can explore sliced severity rates by factor level.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== PAGE 8: SECTION 3 (WEEKS 5-8) ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sec-heading">3. 48-Hour Activity Log (Continued)</div>
+    <table class="log-table">
+      <thead>
+        <tr>
+          <th class="center" style="width: 7%;">Week</th>
+          <th class="center" style="width: 12%;">Date</th>
+          <th class="center" style="width: 17%;">Topic Covered</th>
+          <th class="center" style="width: 7%;">Hours</th>
+          <th style="width: 57%;">Self-Learning &amp; Teamwork Activities</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Week 5 -->
+        <tr><td rowspan="6" class="center bold">5</td><td rowspan="6" class="center bold">05-10-26<br>to<br>10-10-26</td><td rowspan="6" class="center bold">Introduction to<br>Data Mining</td><td class="center">1</td><td>Studied KDD (Knowledge Discovery in Databases) stages, descriptive vs predictive mining, and correlation/association measures.</td></tr>
+        <tr><td class="center">2</td><td>Learned Chi-Square test of independence and bias-corrected Cramér’s V for nominal-to-ordinal feature association strength.</td></tr>
+        <tr><td class="center">3</td><td>Studied information-theoretic feature selection using Mutual Information (<code>mutual_info_classif</code>) to capture non-linear dependencies.</td></tr>
+        <tr><td class="center">4</td><td>Implemented <code>cramers_v_corrected()</code> and <code>_compute_mutual_information()</code> in <code>src/mining.py</code> across all 32 features.</td></tr>
+        <tr><td class="center">5</td><td>Combined Cramér’s V (40%), Mutual Information (25%), and Permutation Importance (35%) into a unified 0–100 Association Score.</td></tr>
+        <tr><td class="center">6</td><td>Team validation: verified top severity drivers—Vehicles Involved (84.6), Casualties (80.6), and Hour of Crash (46.1).</td></tr>
+
+        <!-- Week 6 -->
+        <tr><td rowspan="6" class="center bold">6</td><td rowspan="6" class="center bold">12-10-26<br>to<br>17-10-26</td><td rowspan="6" class="center bold">Association<br>Rule Mining</td><td class="center">1</td><td>Studied Apriori principles, frequent itemsets, Support, Confidence, and Lift metrics for discovering co-occurring conditions.</td></tr>
+        <tr><td class="center">2</td><td>Formulated two-factor risk combination mining targeting Severe/Fatal outcomes with minimum support threshold (<code>min_support &ge; 40</code>).</td></tr>
+        <tr><td class="center">3</td><td>Implemented <code>_mine_high_risk_combinations()</code> filtering condition pairs with Risk Lift &ge; 1.25&times; baseline while excluding <code>Unknown</code> tokens.</td></tr>
+        <tr><td class="center">4</td><td>Analyzed top mined rules: e.g., <i>Driving to the left + 1 vehicle</i> (45.45% severe/fatal, 2.94&times; lift across 44 crashes).</td></tr>
+        <tr><td class="center">5</td><td>Reviewed <i>Collision with pedestrians + 1 vehicle</i> (40.88%, 2.65&times; lift) and <i>Darkness - no lighting + Normal weather</i> (36.52%, 2.37&times; lift).</td></tr>
+        <tr><td class="center">6</td><td>Team collaboration: exported mined rules and plain-English <code>key_findings</code> into lightweight <code>artifacts/insights.json</code>.</td></tr>
+
+        <!-- Week 7 -->
+        <tr><td rowspan="6" class="center bold">7</td><td rowspan="6" class="center bold">19-10-26<br>to<br>24-10-26</td><td rowspan="6" class="center bold">Classification<br>&amp; Clustering</td><td class="center">1</td><td>Studied classification algorithms (Logistic Regression, Random Forest, Gradient Boosting), k-means/clustering evaluation, and imbalance handling.</td></tr>
+        <tr><td class="center">2</td><td>Configured 80/20 stratified train/test split (9,852 train / 2,464 test, <code>random_state=42</code>) and <code>ColumnTransformer</code> preprocessing pipelines.</td></tr>
+        <tr><td class="center">3</td><td>Trained and benchmarked three balanced models in <code>src/train.py</code> with <code>class_weight="balanced"</code> and <code>OneHotEncoder(min_frequency=5)</code>.</td></tr>
+        <tr><td class="center">4</td><td>Evaluated Accuracy, Balanced Accuracy, Macro F1, Weighted F1, ROC-AUC (OvR), and Confusion Matrices across all candidates.</td></tr>
+        <tr><td class="center">5</td><td>Selected <code>HistGradientBoosting (Balanced)</code> (Macro F1 = 0.4676, ROC-AUC = 0.7397) and computed 5-repeat permutation importances.</td></tr>
+        <tr><td class="center">6</td><td>Team discussion: resolved metric selection debate—prioritized Macro F1 &amp; Balanced Accuracy over raw Accuracy due to 84.56% class skew.</td></tr>
+
+        <!-- Week 8 -->
+        <tr><td rowspan="6" class="center bold">8</td><td rowspan="6" class="center bold">16-11-26<br>to<br>21-11-26</td><td rowspan="6" class="center bold">Mini Project /<br>Case Study</td><td class="center">1</td><td>Implemented <code>SeverityPredictor</code> in <code>src/predictor.py</code> with risk tiers and counterfactual single-feature perturbation explanations.</td></tr>
+        <tr><td class="center">2</td><td>Built FastAPI backend (<code>app.py</code>) exposing <code>/api/health</code>, <code>/api/schema</code>, <code>/api/insights</code>, <code>/api/metrics</code>, <code>/api/predict</code>, <code>/api/compare</code>, and <code>/api/sample-checks</code>.</td></tr>
+        <tr><td class="center">3</td><td>Developed responsive 3-tab single-page UI (<code>static/index.html</code>, <code>styles.css</code>, <code>app.js</code>) with presets and side-by-side comparison.</td></tr>
+        <tr><td class="center">4</td><td>Executed end-to-end automated tests via <code>pytest</code> covering data cleaning, zero local CSVs, model inference, and API handlers.</td></tr>
+        <tr><td class="center">5</td><td>Documented architecture, metrics, and viva Q&amp;A in <code>README.md</code> and <code>KNOWLEDGE.md</code>.</td></tr>
+        <tr><td class="center">6</td><td>Final team sync: compiled plots, confusion matrix, evaluation tables, and Self-Learning &amp; Teamwork Report for submission.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== PAGE 9: SECTION 4 TEAMWORK ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sec-heading">4. Teamwork and Contribution</div>
+    <table>
+      <tr>
+        <td class="bold" style="width: 26%;">Team Objective / Mini-Project</td>
+        <td>
+          <b>Problem &amp; Intended Outcome:</b> Road traffic accidents exhibit severe class imbalance and complex interactions across lighting, road geometry, vehicle count, and driver factors. Our team built <b>RoadSafe Insights</b>—an end-to-end data mining and machine learning web application that streams 12,316 real RTA police records in memory (0 MB raw dataset stored on disk), mines statistically significant severity drivers and high-risk two-factor combinations, benchmarks imbalance-aware classifiers, and provides an interactive risk-assessment and scenario-comparison dashboard.
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">My Role and Responsibilities</td>
+        <td>
+          <ul>
+            <li>Designed and implemented the in-memory data streaming and preprocessing module (<code>src/data_pipeline.py</code>), including time-window engineering (<code>Hour</code>, <code>Time_of_day</code>, <code>Is_weekend</code>), text normalization, and target-leakage removal (<code>Casualty_severity</code>).</li>
+            <li>Implemented statistical severity-factor mining (<code>src/mining.py</code>) using bias-corrected Cramér’s V, Mutual Information, and two-factor risk-lift rule discovery.</li>
+            <li>Participated in benchmarking <code>LogisticRegression</code>, <code>RandomForestClassifier</code>, and <code>HistGradientBoostingClassifier</code> in <code>src/train.py</code> and documenting evaluation results.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Coordination and Communication</td>
+        <td>
+          Weekly sprint syncs were held alongside regular code and artifact reviews in our shared project workspace. Tasks were modularized cleanly across four Python modules (<code>data_pipeline.py</code>, <code>mining.py</code>, <code>train.py</code>, <code>predictor.py</code>) and a FastAPI + static frontend (<code>app.py</code>, <code>static/</code>). JSON schema contracts (<code>metrics.json</code>, <code>insights.json</code>, <code>schema.json</code>) allowed backend modeling and frontend dashboard development to progress in parallel, followed by integration verification via <code>pytest</code>.
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">How Decisions or Disagreements Were Handled</td>
+        <td>
+          <b>Factual Example — Model Selection Criterion:</b> Initially, <code>RandomForestClassifier (Balanced)</code> achieved higher overall Accuracy (<b>82.47%</b>) than <code>HistGradientBoostingClassifier (Balanced)</code> (<b>78.33%</b>). However, because 84.56% of records are <i>Slight Injury</i>, raw accuracy favors majority-class predictions. After comparing per-class recall, <b>Macro F1</b> (<code>0.4676</code> vs <code>0.4675</code>), <b>Balanced Accuracy</b> (<code>44.67%</code> vs <code>43.52%</code>), and <b>Macro ROC-AUC</b> (<code>0.7397</code> vs <code>0.7169</code>), the team agreed to select <code>HistGradientBoosting (Balanced)</code> by Macro F1 so rare Serious and Fatal injuries receive stronger sensitivity. Similarly, the team verified and removed <code>Casualty_severity</code> to prevent post-crash data leakage.
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Contribution of other Team Members</td>
+        <td>
+          <ul>
+            <li><span class="placeholder">&lt;Team Member 1 — Name &amp; USN&gt;</span>: Developed <code>SeverityPredictor</code> counterfactual local explanations (<code>_explain_scenario</code>) and FastAPI REST endpoints (<code>/api/predict</code>, <code>/api/compare</code>, <code>/api/sample-checks</code>).</li>
+            <li><span class="placeholder">&lt;Team Member 2 — Name &amp; USN&gt;</span>: Built the responsive 3-tab web interface (<code>static/index.html</code>, <code>styles.css</code>, <code>app.js</code>), scenario presets, and automated test suite (<code>tests/test_app.py</code>).</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Outcome of Teamwork</td>
+        <td>
+          Delivered a complete, reproducible, and tested software application (<code>RoadSafe Insights</code>) featuring: (1) zero local dataset storage, (2) mined rankings of all 32 accident attributes and 8 high-risk condition pairs, (3) a serialized <code>HistGradientBoosting (Balanced)</code> pipeline (<code>Macro ROC-AUC = 0.7397</code>), and (4) a live browser dashboard with scenario comparison and unseen test-case verification.
+        </td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== PAGE 10: SECTION 5 CASE STUDY ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sec-heading">5. Case Study Understanding, Domain Exploration</div>
+    <table>
+      <tr>
+        <td class="bold" style="width: 26%;">Case study title and domain</td>
+        <td>
+          <b>Title:</b> <i>Traffic Accident Severity Analysis &amp; Risk Prediction Studio (RoadSafe Insights)</i><br>
+          <b>Domain:</b> <b>Transport, Urban Mobility &amp; Public Road Safety</b>
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Problem statement</td>
+        <td>
+          Road traffic collisions cause substantial human injury and fatality burdens globally. Police departments collect detailed crash logs (time, lighting, weather, road geometry, vehicle type, driver experience, collision pattern), yet raw records are rarely mined into actionable risk profiles. Key stakeholders—traffic police, municipal road engineers, emergency dispatchers, and drivers—need data-driven insights into which environmental and behavioral conditions escalate crashes from minor property/slight injuries to serious or fatal outcomes.
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Objectives and scope</td>
+        <td>
+          <ul>
+            <li><b>Objective 1:</b> Stream and clean 12,316 real-world RTA police crash records strictly in memory without persisting raw CSV files on disk.</li>
+            <li><b>Objective 2:</b> Quantify statistical and model-assisted severity associations across 32 attributes using Cramér’s V, Mutual Information, and Permutation Importance.</li>
+            <li><b>Objective 3:</b> Discover multi-factor high-risk condition combinations exceeding 1.25&times; the baseline 15.44% Severe/Fatal rate (minimum support &ge; 40).</li>
+            <li><b>Objective 4:</b> Train, evaluate, and deploy a multi-class classifier achieving &gt;0.73 Macro ROC-AUC in a FastAPI web interface with live scenario explanations.</li>
+          </ul>
+          <b>Scope:</b> Pre-crash and at-scene crash factors across 3 target classes (<i>Slight Injury</i>, <i>Serious Injury</i>, <i>Fatal Injury</i>); post-outcome attributes such as <i>Casualty_severity</i> are excluded.
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Domain exploration</td>
+        <td>
+          <ul>
+            <li><b>Domain Terminology:</b> <i>Slight Injury</i> (minor/non-hospitalized), <i>Serious Injury</i> (hospitalization/major trauma), <i>Fatal Injury</i> (loss of life), <i>Risk Lift</i> (ratio of subgroup severe/fatal rate to overall 15.44% baseline), <i>Road Alignment</i>, <i>Junction Type</i> (Y-Shape, T-Shape, O-Shape, Crossing), and <i>Lanes/Medians</i>.</li>
+            <li><b>Current Process &amp; Gap:</b> Traditional accident reports record incident attributes post-hoc in tabular logs without interactive predictive scoring or multi-factor risk quantification.</li>
+            <li><b>Analytics Role:</b> Enables proactive hazard identification (e.g., unlit roads at night, single-vehicle lane deviations, pedestrian crossings) and what-if mitigation testing.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Self-learning activities</td>
+        <td>
+          <ul>
+            <li><b>Scikit-learn Documentation (v1.9.1):</b> <code>HistGradientBoostingClassifier</code>, <code>ColumnTransformer</code>, <code>OneHotEncoder</code>, <code>permutation_importance</code> — <i>https://scikit-learn.org</i> (Oct 2026).</li>
+            <li><b>SciPy &amp; Pandas Guides:</b> <code>chi2_contingency</code>, Cramér’s V bias correction, and <code>io.StringIO</code> in-memory CSV streaming (Sep–Oct 2026).</li>
+            <li><b>FastAPI &amp; Pydantic Docs:</b> REST API design, request validation, and static web hosting — <i>https://fastapi.tiangolo.com</i> (Nov 2026).</li>
+            <li><b>Course Textbooks &amp; Lectures:</b> Han, Kamber &amp; Pei — <i>Data Mining: Concepts and Techniques</i> (Data Preprocessing, OLAP, Association Rules, Classification).</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Expected analytical value</td>
+        <td>
+          Supports evidence-based road safety interventions: quantifying how conditions like <i>Darkness - no lighting</i> (1.82&times; severe/fatal lift), <i>Single-vehicle crashes</i> (1.82&times; lift), and <i>Driving to the left + 1 vehicle</i> (2.94&times; lift) elevate crash severity, while allowing users to test how changing lighting, speed/cause, or road context alters predicted injury risk in real time.
+        </td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== PAGE 11: SECTION 6 DATASET & PREPROCESSING ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sec-heading">6. Dataset Study &amp; Data Pre-processing</div>
+    <table class="table-compact">
+      <tr>
+        <td class="bold" style="width: 24%;">Dataset description and source</td>
+        <td>
+          <b>Name:</b> Road Traffic Accidents (RTA) Police Dataset (Addis Ababa Sub-city Police Departments mirror).<br>
+          <b>URL / Source:</b> <code>https://raw.githubusercontent.com/avikumart/Road-Traffic-Severity-Classification-Project/main/RTA%20Dataset.csv</code><br>
+          <b>Collection Method:</b> Streamed dynamically over HTTPS into RAM via <code>requests.get()</code> + <code>io.StringIO</code> (no local CSV saved).<br>
+          <b>Dimensions:</b> <b>12,316 rows &times; 32 raw columns</b> (public educational/research mirror).
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Attribute dictionary (Key Fields)</td>
+        <td>
+          <ul>
+            <li><b>Accident_severity</b> (Categorical Target): <i>Slight Injury</i> (10,415), <i>Serious Injury</i> (1,743), <i>Fatal Injury</i> (158).</li>
+            <li><b>Hour</b> (Numeric, 0–23) &amp; <b>Time_of_day</b> (Categorical, 5 windows): Engineered from raw <code>Time</code> (HH:MM:SS).</li>
+            <li><b>Day_of_week</b> &amp; <b>Is_weekend</b> (Categorical): Crash weekday and derived Saturday/Sunday flag.</li>
+            <li><b>Light_conditions</b>, <b>Weather_conditions</b>, <b>Road_surface_conditions</b>, <b>Types_of_Junction</b> (Categorical): Scene environment &amp; geometry.</li>
+            <li><b>Type_of_collision</b>, <b>Cause_of_accident</b>, <b>Type_of_vehicle</b>, <b>Age_band_of_driver</b>, <b>Driving_experience</b> (Categorical): Crash &amp; driver context.</li>
+            <li><b>Number_of_vehicles_involved</b>, <b>Number_of_casualties</b> (Numeric integers): Crash scale indicators.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Data quality assessment</td>
+        <td>
+          <ul>
+            <li><b>Severe Class Imbalance:</b> 84.56% Slight vs. 14.15% Serious vs. 1.28% Fatal (15.44% combined Severe/Fatal).</li>
+            <li><b>Missing / Inconsistent Tokens:</b> Mixed missing markers (<code>na</code>, <code>n/a</code>, <code>unknown</code>, <code>NaN</code>) and target casing variation (<code>"Fatal injury"</code> vs <code>"Fatal Injury"</code>).</li>
+            <li><b>String/Encoding Artifacts:</b> Corrupted tokens in source CSV such as <code>"41?100Q"</code>, <code>"NormalNormal"</code>, and <code>"statioNot a Pedestrianry"</code>.</li>
+            <li><b>High Cardinality &amp; Leakage:</b> Raw <code>Time</code> has &gt;1,000 unique strings; <code>Casualty_severity</code> leaks post-crash outcome severity.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Pre-processing workflow</td>
+        <td>
+          1. <b>Cleaning (<code>clean_accident_dataframe</code>):</b> Normalize whitespace, unify missing markers to <code>"Unknown"</code>, fix text artifacts, standardize target labels.<br>
+          2. <b>Feature Engineering &amp; Leakage Removal:</b> Extract integer <code>Hour</code>, map to 5 <code>Time_of_day</code> bins, derive <code>Is_weekend</code>, drop raw <code>Time</code> and <code>Casualty_severity</code>.<br>
+          3. <b>Stratified Split:</b> 80% Train (<b>9,852</b> rows) / 20% Test (<b>2,464</b> rows) preserving exact class ratios.<br>
+          4. <b>Pipeline Encoding (<code>ColumnTransformer</code>):</b> Numeric &rarr; median <code>SimpleImputer</code> (+ <code>StandardScaler</code> for Logistic Regression); Categorical &rarr; constant <code>"Unknown"</code> imputer + <code>OneHotEncoder(handle_unknown="ignore", min_frequency=5)</code>.
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Justification and reproducibility</td>
+        <td>
+          Dropping <code>Casualty_severity</code> prevents data leakage; <code>min_frequency=5</code> prevents sparse one-hot overfitting; balanced weights counter class skew.<br>
+          <b>Reproducibility:</b> <code>random_state=42</code> across splits, models, and permutation importance. Software versions: Python <code>3.14.3</code>, pandas <code>3.0.5</code>, numpy <code>2.5.1</code>, scipy <code>1.18.1</code>, scikit-learn <code>1.9.1</code>, joblib <code>1.6.0</code>, fastapi <code>0.143.0</code>.
+        </td>
+      </tr>
+    </table>
+
+    <div class="sub-heading-left" style="margin-top: 8px;">Dataset Summary</div>
+    <table class="table-compact">
+      <thead>
+        <tr>
+          <th style="width: 22%;">Item</th>
+          <th style="width: 24%;">Before Cleaning</th>
+          <th style="width: 24%;">After Cleaning</th>
+          <th style="width: 30%;">Notes / Justification</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="bold">Number of records</td><td>12,316</td><td>12,316</td><td>All records retained; split 9,852 train / 2,464 test (80/20 stratified).</td></tr>
+        <tr><td class="bold">Number of attributes</td><td>32 raw columns</td><td>32 features + 1 target</td><td>Dropped <code>Time</code> &amp; <code>Casualty_severity</code> (-2); engineered <code>Hour</code>, <code>Time_of_day</code>, <code>Is_weekend</code> (+3).</td></tr>
+        <tr><td class="bold">Missing values</td><td>Mixed <code>NaN</code>, <code>na</code>, <code>n/a</code>, <code>Unknown</code></td><td>Unified to <code>"Unknown"</code> / median-imputed</td><td>Numeric gaps median-imputed; categorical gaps imputed as <code>"Unknown"</code>.</td></tr>
+        <tr><td class="bold">Duplicate / noisy tokens</td><td>Artifacts (<code>41?100Q</code>, <code>NormalNormal</code>)</td><td>Normalized clean categories</td><td>Regex &amp; string normalization applied in <code>_normalize_text_value()</code>.</td></tr>
+        <tr><td class="bold">Target / key fields</td><td><code>Accident_severity</code> (mixed case)</td><td>3 canonical classes</td><td>Slight Injury (10,415), Serious Injury (1,743), Fatal Injury (158).</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== PAGE 12: SECTION 7 IMPLEMENTATION & EVALUATION ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sec-heading">7. Classification &amp; Association Analytics Implementation</div>
+    <table class="table-compact">
+      <tr>
+        <td class="bold" style="width: 24%;">Objective and target variable</td>
+        <td>
+          <b>Predictive Task:</b> Multi-class classification of <code>Accident_severity</code> into <b>Slight Injury</b>, <b>Serious Injury</b>, or <b>Fatal Injury</b>, alongside statistical &amp; rule-based mining of severity drivers for an interactive decision-support UI.
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Algorithm and rationale</td>
+        <td>
+          <b>Primary Selected Algorithm: <code>HistGradientBoostingClassifier (Balanced)</code></b> — a histogram-based gradient boosting ensemble (inspired by LightGBM) that builds decision trees sequentially to correct prior gradient errors while binning features into fast histograms. Chosen over linear Logistic Regression (cannot model complex feature interactions) and Random Forest (slightly lower Macro F1 and ROC-AUC) because it captures non-linear risk combinations (e.g., <i>darkness + single vehicle + high speed</i>) with class-balanced weighting.
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Experimental setup</td>
+        <td>
+          <ul>
+            <li><b>Features:</b> 32 cleaned/engineered features (3 numeric, 29 categorical).</li>
+            <li><b>Baseline &amp; Candidates:</b> Benchmarked <code>LogisticRegression (max_iter=1000, class_weight="balanced")</code>, <code>RandomForestClassifier (n_estimators=220, min_samples_leaf=3, class_weight="balanced")</code>, and <code>HistGradientBoostingClassifier (learning_rate=0.08, max_iter=250, max_leaf_nodes=31, l2_regularization=2.0, class_weight="balanced")</code>.</li>
+            <li><b>Split &amp; Selection Criterion:</b> Stratified 80/20 split (<code>random_state=42</code>); winner selected by <b>Macro F1</b> to prevent majority-class collapse.</li>
+            <li><b>Association Mining:</b> Bias-corrected Cramér’s V (40%) + Mutual Information (25%) + 5-repeat Permutation Importance (35%), plus 2-factor Lift mining (<code>min_support &ge; 40</code>, <code>lift &ge; 1.25</code>).</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Evaluation &amp; Model Comparison</td>
+        <td>
+          <table class="table-compact" style="margin: 2px 0;">
+            <thead>
+              <tr><th>Model</th><th class="center">Accuracy</th><th class="center">Balanced Acc.</th><th class="center">Macro F1</th><th class="center">Weighted F1</th><th class="center">ROC-AUC (OvR)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Logistic Regression (Balanced)</td><td class="center">0.5142</td><td class="center">0.3995</td><td class="center">0.3161</td><td class="center">0.5975</td><td class="center">0.5994</td></tr>
+              <tr><td>Random Forest (Balanced)</td><td class="center">0.8247</td><td class="center">0.4352</td><td class="center">0.4675</td><td class="center">0.8024</td><td class="center">0.7169</td></tr>
+              <tr style="background:#ecfdf5;"><td class="bold">HistGradientBoosting (Balanced) ★</td><td class="center bold">0.7833</td><td class="center bold">0.4467</td><td class="center bold">0.4676</td><td class="center bold">0.7834</td><td class="center bold">0.7397</td></tr>
+            </tbody>
+          </table>
+          <table class="table-compact" style="margin: 4px 0 0 0;">
+            <thead>
+              <tr><th>Per-Class Metrics (Selected Model)</th><th class="center">Precision</th><th class="center">Recall</th><th class="center">F1-Score</th><th class="center">Test Support</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Slight Injury</td><td class="center">0.8736</td><td class="center">0.8724</td><td class="center">0.8730</td><td class="center">2,084</td></tr>
+              <tr><td>Serious Injury</td><td class="center">0.2884</td><td class="center">0.3066</td><td class="center">0.2972</td><td class="center">349</td></tr>
+              <tr><td>Fatal Injury</td><td class="center">0.4167</td><td class="center">0.1613</td><td class="center">0.2326</td><td class="center">31</td></tr>
+            </tbody>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td class="bold">Results and interpretation</td>
+        <td>
+          <code>HistGradientBoosting (Balanced)</code> achieved the highest <b>Macro F1 (0.4676)</b>, highest <b>Balanced Accuracy (44.67%)</b>, and highest <b>Macro ROC-AUC (0.7397)</b>. While Logistic Regression over-predicted minority classes (51.42% accuracy) and Random Forest favored the majority Slight class (82.47% accuracy, lower minority recall), HistGradientBoosting achieved <b>41.67% precision on Fatal Injury</b> and <b>30.66% recall on Serious Injury</b>. Remaining errors arise primarily from overlap between Slight and Serious injury features (259 Slight predicted as Serious, 242 Serious predicted as Slight) and the small Fatal sample size (31 test cases).
+        </td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== PAGE 13: IMPLEMENTATION EVIDENCE (PLOTS & RULES) ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sub-heading-left" style="font-size: 12.5pt;">7.1 Implementation Evidence — Plots, Confusion Matrix &amp; Mined Rules</div>
+
+    <div class="plot-wrap avoid-break">
+      <img src="assets/model_comparison.png" alt="Model Comparison Chart" style="max-height: 195px;">
+      <div class="plot-caption">Figure 1: Benchmark comparison across Accuracy, Balanced Accuracy, Macro F1, and Macro ROC-AUC on held-out test set (n = 2,464).</div>
+    </div>
+
+    <div style="display: flex; gap: 12px; align-items: flex-start; margin: 6px 0;" class="avoid-break">
+      <div style="flex: 1; text-align: center;">
+        <img src="assets/confusion_matrix.png" alt="Confusion Matrix" style="width: 100%; max-height: 195px; border: 1px solid #cbd5e1;">
+        <div class="plot-caption">Figure 2: 3&times;3 Confusion Matrix of HistGradientBoosting (Balanced).</div>
+      </div>
+      <div style="flex: 1.25; text-align: center;">
+        <img src="assets/top_factors.png" alt="Top Severity Factors" style="width: 100%; max-height: 195px; border: 1px solid #cbd5e1;">
+        <div class="plot-caption">Figure 3: Top 10 severity drivers ranked by 0–100 Association Score.</div>
+      </div>
+    </div>
+
+    <div class="sub-heading-left" style="margin-top: 6px;">Top Mined High-Risk Condition Combinations (Min Support &ge; 40, Lift &ge; 1.25&times;)</div>
+    <table class="table-compact">
+      <thead>
+        <tr>
+          <th>Factor A = Value</th>
+          <th>Factor B = Value</th>
+          <th class="center">Crashes</th>
+          <th class="center">Severe/Fatal %</th>
+          <th class="center">Risk Lift</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Primary Cause = Driving to the left</td><td>Vehicles Involved = 1</td><td class="center">44</td><td class="center">45.45%</td><td class="center bold">2.94&times;</td></tr>
+        <tr><td>Collision Type = Collision with pedestrians</td><td>Vehicles Involved = 1</td><td class="center">159</td><td class="center">40.88%</td><td class="center bold">2.65&times;</td></tr>
+        <tr><td>Time of Day = Night (20-23)</td><td>Vehicles Involved = 1</td><td class="center">286</td><td class="center">37.76%</td><td class="center bold">2.45&times;</td></tr>
+        <tr><td>Lighting Conditions = Darkness - no lighting</td><td>Weather = Normal</td><td class="center">115</td><td class="center">36.52%</td><td class="center bold">2.37&times;</td></tr>
+        <tr><td>Time of Day = Late Night (00-05)</td><td>Vehicles Involved = 1</td><td class="center">152</td><td class="center">36.18%</td><td class="center bold">2.34&times;</td></tr>
+        <tr><td>Road Surface = Wet or damp</td><td>Junction Type = O Shape</td><td class="center">51</td><td class="center">35.29%</td><td class="center bold">2.29&times;</td></tr>
+      </tbody>
+    </table>
+
+    <div class="sub-heading-left" style="margin-top: 6px;">Limitations, Privacy &amp; Ethical Considerations</div>
+    <ul style="font-size: 9pt;">
+      <li><b>Data Privacy &amp; Local Footprint:</b> Public anonymized police records contain no names, license plates, or personal identifiers; the pipeline streams CSV data purely in RAM (0 MB dataset stored on disk).</li>
+      <li><b>Class Imbalance &amp; Reporting Bias:</b> Fatal cases represent only 1.28% (158 records), limiting recall on rare fatal scenarios; police reporting of attributes like <i>Cause_of_accident</i> or <i>"Unknown"</i> entries may introduce recording bias.</li>
+      <li><b>Intended Use:</b> Designed strictly as a probabilistic risk-awareness and educational decision-support tool, not as an autonomous legal or emergency-response authority.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ==================== PAGE 14: IMPLEMENTATION EVIDENCE (CODE & REPRO) ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sub-heading-left" style="font-size: 12.5pt;">7.2 Implementation Evidence — Source Code Excerpts &amp; Reproduction Steps</div>
+
+    <div class="bold" style="font-size: 9.5pt;">A. Candidate Pipeline &amp; Selected Classifier (<code>src/train.py</code>, lines 122–137 &amp; 407–410)</div>
+    <div class="code-block">"HistGradientBoosting (Balanced)": Pipeline([
+    ("pre", dense_pre),
+    ("clf", HistGradientBoostingClassifier(
+        learning_rate=0.08,
+        max_iter=250,
+        max_leaf_nodes=31,
+        l2_regularization=2.0,
+        class_weight="balanced",
+        random_state=42,
+    )),
+])
+best_name = max(comparison, key=lambda item: item["macro_f1"])["model"]</div>
+
+    <div class="bold" style="font-size: 9.5pt;">B. Statistical &amp; Model-Assisted Factor Mining (<code>src/mining.py</code>, lines 227–235)</div>
+    <div class="code-block">for item in factor_rankings:
+    combined = (
+        0.40 * (item["cramers_v"] / max_v)
+        + 0.25 * (item["mutual_info"] / max_mi)
+        + 0.35 * (item["model_importance"] / max_imp)
+    )
+    item["association_score"] = round(100.0 * combined, 1)</div>
+
+    <div class="bold" style="font-size: 9.5pt;">C. In-Memory Streaming Loader (<code>src/data_pipeline.py</code>, lines 220–227)</div>
+    <div class="code-block">def load_dataset_in_memory(url: str = DATASET_URL, timeout: int = 30) -> pd.DataFrame:
+    response = requests.get(url, timeout=timeout)
+    response.raise_for_status()
+    return pd.read_csv(io.StringIO(response.text))</div>
+
+    <div class="sub-heading-left" style="margin-top: 8px;">Steps to Reproduce Results &amp; Launch Web Application</div>
+    <ol style="font-size: 9.5pt;">
+      <li>Install dependencies from <code>requirements.txt</code>: <code>pip install -r requirements.txt</code> (FastAPI, Uvicorn, pandas, NumPy, scikit-learn, SciPy, joblib, requests, Pydantic, pytest).</li>
+      <li>Re-stream the dataset in RAM, mine factors, benchmark models, and write <code>artifacts/</code>: <code>python -m src.train</code>.</li>
+      <li>Verify all automated checks (zero local CSV files, cleaning rules, inference, API routes): <code>pytest -v</code>.</li>
+      <li>Launch the interactive web studio: <code>python app.py</code> and open <code>http://127.0.0.1:8000</code> in a browser.</li>
+    </ol>
+
+    <div class="sub-heading-left" style="margin-top: 8px;">Project Repository Structure</div>
+    <div class="code-block">Data_Mining/
+├── app.py                     # FastAPI server &amp; REST API (/api/predict, /api/compare, /api/insights, /api/metrics)
+├── requirements.txt           # Python dependencies
+├── src/
+│   ├── data_pipeline.py       # HTTPS in-memory streaming, cleaning, feature engineering
+│   ├── mining.py              # Cramér's V, Mutual Information, Risk Lift, 2-factor rules
+│   ├── train.py               # Stratified split, 3-model benchmarking, permutation importance
+│   └── predictor.py           # Runtime inference, risk tiers, counterfactual risk drivers
+├── artifacts/                 # model.joblib, metrics.json, insights.json, schema.json
+├── static/                    # Interactive 3-tab HTML/CSS/JS dashboard
+└── tests/test_app.py          # Automated verification suite</div>
+  </div>
+</div>
+
+<!-- ==================== PAGE 15: SECTION 8 REFLECTION & CONCLUSION ==================== -->
+<div class="page">
+  <div class="page-frame">
+    <div class="sec-heading">8. Overall Reflection and Conclusion</div>
+    <div style="border: 1px solid #cbd5e1; padding: 14px 16px; background: #fcfcfd; margin-top: 8px; font-size: 10.8pt; line-height: 1.65;">
+      <p>
+        Completing the 48-hour Self-Learning and Teamwork program in Data Mining and Data Warehousing (BCI24505D) significantly strengthened
+        both our theoretical understanding and hands-on engineering skills. Moving from foundational warehousing architectures, dimensional
+        modeling, ETL pipelines, and OLAP slicing into statistical data mining and predictive modeling taught us how raw real-world records
+        are transformed into reliable analytical systems.
+      </p>
+      <p>
+        Working independently on documentation and algorithm internals improved our ability to diagnose practical machine learning challenges—most
+        notably handling severe class imbalance (84.56% Slight vs. 1.28% Fatal crashes), preventing target leakage by dropping post-outcome
+        attributes (<code>Casualty_severity</code>), and justifying model selection using Macro F1 and Balanced Accuracy rather than misleading raw
+        accuracy. Collaborating as a team to modularize the codebase across <code>src/data_pipeline.py</code>, <code>src/mining.py</code>,
+        <code>src/train.py</code>, <code>src/predictor.py</code>, and a FastAPI web interface reinforced clean API design, code review discipline,
+        and automated testing with <code>pytest</code>.
+      </p>
+      <p style="margin-bottom: 0;">
+        In future work, we would improve minority-class recall for Serious and Fatal crashes by experimenting with SMOTE/cost-sensitive threshold
+        tuning, ordinal classification losses, hyperparameter optimization via cross-validated Grid/Bayesian search, and incorporating external
+        road-speed or traffic-density features.
+      </p>
+    </div>
+
+    <div class="sec-heading" style="margin-top: 24px;">9. Proof of Documents</div>
+    <p>Attach supporting evidence below (certificates, Geo-tagged team/lab photos, web application output screenshots, and source code verification):</p>
+    <table>
+      <thead>
+        <tr><th style="width: 28%;">Evidence Item</th><th style="width: 47%;">Description / Reference</th><th style="width: 25%;">Attachment Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="bold">1. Source Code &amp; Artifacts</td><td>Verified workspace modules (<code>app.py</code>, <code>src/*.py</code>, <code>tests/test_app.py</code>, <code>artifacts/*</code>).</td><td>Included in Section 7.2</td></tr>
+        <tr><td class="bold">2. Model Plots &amp; Matrices</td><td>Generated model comparison chart, 3&times;3 confusion matrix, and top-factor ranking plot.</td><td>Included in Section 7.1</td></tr>
+        <tr><td class="bold">3. Web UI Screenshots</td><td>Screenshots of <i>Scenario Risk Checker</i>, <i>Mined Severity Factors</i>, and <i>Check Model Accuracy</i> tabs.</td><td><span class="placeholder">[Attach Screenshots]</span></td></tr>
+        <tr><td class="bold">4. Certificates &amp; Geo-tagged Photos</td><td>Course completion certificates and geo-tagged collaborative session photographs.</td><td><span class="placeholder">[Attach Photos / Certs]</span></td></tr>
+      </tbody>
+    </table>
+
+    <div class="sec-heading" style="margin-top: 24px;">10. Declaration and Verification</div>
+    <p>
+      I declare that this report accurately represents the self-learning and teamwork activities I completed. The recorded hours and
+      supporting evidence are truthful and can be verified if required.
+    </p>
+    <table style="margin-top: 12px;">
+      <thead>
+        <tr>
+          <th style="width: 50%;">Student Signature</th>
+          <th style="width: 50%;">Faculty Remarks</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="height: 62px; vertical-align: middle;"><span class="placeholder">[Sign here]</span></td>
+          <td style="height: 62px;"></td>
+        </tr>
+        <tr>
+          <td>Date: <span class="placeholder">[DD/MM/YYYY]</span></td>
+          <td>Faculty Signature: ________________________</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+</body>
+</html>

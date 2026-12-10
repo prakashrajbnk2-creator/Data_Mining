@@ -1,0 +1,3145 @@
+{
+  "summary": {
+    "total_records": 12316,
+    "class_counts": {
+      "Slight Injury": 10415,
+      "Serious Injury": 1743,
+      "Fatal Injury": 158
+    },
+    "baseline_severe_or_fatal_pct": 15.44,
+    "baseline_fatal_pct": 1.28
+  },
+  "factor_rankings": [
+    {
+      "feature": "Number_of_vehicles_involved",
+      "label": "Vehicles Involved",
+      "group": "Crash Dynamics",
+      "cramers_v": 0.1105,
+      "mutual_info": 0.0132,
+      "p_value": 2.88251745292508e-63,
+      "model_importance": 0.0436,
+      "highest_risk_level": {
+        "value": "1",
+        "count": 1996,
+        "share_pct": 16.21,
+        "slight_count": 1434,
+        "serious_count": 519,
+        "fatal_count": 43,
+        "severe_or_fatal_pct": 28.16,
+        "fatal_pct": 2.15,
+        "risk_lift": 1.82
+      },
+      "lowest_risk_level": {
+        "value": "4+",
+        "count": 412,
+        "share_pct": 3.35,
+        "slight_count": 361,
+        "serious_count": 51,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 12.38,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.8
+      },
+      "association_score": 84.6
+    },
+    {
+      "feature": "Number_of_casualties",
+      "label": "People Injured / Casualties",
+      "group": "Crash Dynamics",
+      "cramers_v": 0.0899,
+      "mutual_info": 0.0069,
+      "p_value": 1.6973938403274037e-41,
+      "model_importance": 0.0779,
+      "highest_risk_level": {
+        "value": "4+",
+        "count": 720,
+        "share_pct": 5.85,
+        "slight_count": 565,
+        "serious_count": 105,
+        "fatal_count": 50,
+        "severe_or_fatal_pct": 21.53,
+        "fatal_pct": 6.94,
+        "risk_lift": 1.39
+      },
+      "lowest_risk_level": {
+        "value": "2",
+        "count": 2290,
+        "share_pct": 18.59,
+        "slight_count": 1966,
+        "serious_count": 300,
+        "fatal_count": 24,
+        "severe_or_fatal_pct": 14.15,
+        "fatal_pct": 1.05,
+        "risk_lift": 0.92
+      },
+      "association_score": 80.6
+    },
+    {
+      "feature": "Hour",
+      "label": "Hour of Crash (0-23)",
+      "group": "When & Where",
+      "cramers_v": 0.0511,
+      "mutual_info": 0.0042,
+      "p_value": 1.6706637200871843e-12,
+      "model_importance": 0.0437,
+      "highest_risk_level": {
+        "value": "Late Night (00-05)",
+        "count": 675,
+        "share_pct": 5.48,
+        "slight_count": 539,
+        "serious_count": 119,
+        "fatal_count": 17,
+        "severe_or_fatal_pct": 20.15,
+        "fatal_pct": 2.52,
+        "risk_lift": 1.31
+      },
+      "lowest_risk_level": {
+        "value": "Evening Rush (16-19)",
+        "count": 3813,
+        "share_pct": 30.96,
+        "slight_count": 3267,
+        "serious_count": 496,
+        "fatal_count": 50,
+        "severe_or_fatal_pct": 14.32,
+        "fatal_pct": 1.31,
+        "risk_lift": 0.93
+      },
+      "association_score": 46.1
+    },
+    {
+      "feature": "Is_weekend",
+      "label": "Weekend",
+      "group": "When & Where",
+      "cramers_v": 0.0512,
+      "mutual_info": 0.0012,
+      "p_value": 3.6542922963959586e-08,
+      "model_importance": 0.0491,
+      "highest_risk_level": {
+        "value": "Yes",
+        "count": 3133,
+        "share_pct": 25.44,
+        "slight_count": 2626,
+        "serious_count": 435,
+        "fatal_count": 72,
+        "severe_or_fatal_pct": 16.18,
+        "fatal_pct": 2.3,
+        "risk_lift": 1.05
+      },
+      "lowest_risk_level": {
+        "value": "No",
+        "count": 9183,
+        "share_pct": 74.56,
+        "slight_count": 7789,
+        "serious_count": 1308,
+        "fatal_count": 86,
+        "severe_or_fatal_pct": 15.18,
+        "fatal_pct": 0.94,
+        "risk_lift": 0.98
+      },
+      "association_score": 42.9
+    },
+    {
+      "feature": "Types_of_Junction",
+      "label": "Junction Type",
+      "group": "Road & Weather",
+      "cramers_v": 0.0419,
+      "mutual_info": 0.0025,
+      "p_value": 3.638729323243607e-07,
+      "model_importance": 0.0444,
+      "highest_risk_level": {
+        "value": "Other",
+        "count": 445,
+        "share_pct": 3.61,
+        "slight_count": 360,
+        "serious_count": 83,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 19.1,
+        "fatal_pct": 0.45,
+        "risk_lift": 1.24
+      },
+      "lowest_risk_level": {
+        "value": "T Shape",
+        "count": 60,
+        "share_pct": 0.49,
+        "slight_count": 53,
+        "serious_count": 7,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 11.67,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.76
+      },
+      "association_score": 39.9
+    },
+    {
+      "feature": "Age_band_of_driver",
+      "label": "Driver Age Band",
+      "group": "Driver & Vehicle",
+      "cramers_v": 0.0462,
+      "mutual_info": 0.0025,
+      "p_value": 3.673673192795839e-10,
+      "model_importance": 0.0265,
+      "highest_risk_level": {
+        "value": "Under 18",
+        "count": 825,
+        "share_pct": 6.7,
+        "slight_count": 644,
+        "serious_count": 169,
+        "fatal_count": 12,
+        "severe_or_fatal_pct": 21.94,
+        "fatal_pct": 1.45,
+        "risk_lift": 1.42
+      },
+      "lowest_risk_level": {
+        "value": "Unknown",
+        "count": 1548,
+        "share_pct": 12.57,
+        "slight_count": 1370,
+        "serious_count": 172,
+        "fatal_count": 6,
+        "severe_or_fatal_pct": 11.5,
+        "fatal_pct": 0.39,
+        "risk_lift": 0.74
+      },
+      "association_score": 33.4
+    },
+    {
+      "feature": "Day_of_week",
+      "label": "Day of Week",
+      "group": "When & Where",
+      "cramers_v": 0.0378,
+      "mutual_info": 0.0018,
+      "p_value": 4.300318794119764e-06,
+      "model_importance": 0.0309,
+      "highest_risk_level": {
+        "value": "Saturday",
+        "count": 1666,
+        "share_pct": 13.53,
+        "slight_count": 1384,
+        "serious_count": 245,
+        "fatal_count": 37,
+        "severe_or_fatal_pct": 16.93,
+        "fatal_pct": 2.22,
+        "risk_lift": 1.1
+      },
+      "lowest_risk_level": {
+        "value": "Monday",
+        "count": 1681,
+        "share_pct": 13.65,
+        "slight_count": 1465,
+        "serious_count": 204,
+        "fatal_count": 12,
+        "severe_or_fatal_pct": 12.85,
+        "fatal_pct": 0.71,
+        "risk_lift": 0.83
+      },
+      "association_score": 31.0
+    },
+    {
+      "feature": "Time_of_day",
+      "label": "Time of Day",
+      "group": "When & Where",
+      "cramers_v": 0.0511,
+      "mutual_info": 0.0027,
+      "p_value": 1.6706637200871843e-12,
+      "model_importance": 0.013,
+      "highest_risk_level": {
+        "value": "Late Night (00-05)",
+        "count": 675,
+        "share_pct": 5.48,
+        "slight_count": 539,
+        "serious_count": 119,
+        "fatal_count": 17,
+        "severe_or_fatal_pct": 20.15,
+        "fatal_pct": 2.52,
+        "risk_lift": 1.31
+      },
+      "lowest_risk_level": {
+        "value": "Evening Rush (16-19)",
+        "count": 3813,
+        "share_pct": 30.96,
+        "slight_count": 3267,
+        "serious_count": 496,
+        "fatal_count": 50,
+        "severe_or_fatal_pct": 14.32,
+        "fatal_pct": 1.31,
+        "risk_lift": 0.93
+      },
+      "association_score": 29.5
+    },
+    {
+      "feature": "Light_conditions",
+      "label": "Lighting Conditions",
+      "group": "Road & Weather",
+      "cramers_v": 0.0398,
+      "mutual_info": 0.0016,
+      "p_value": 4.6279540659702016e-08,
+      "model_importance": 0.0189,
+      "highest_risk_level": {
+        "value": "Darkness - no lighting",
+        "count": 192,
+        "share_pct": 1.56,
+        "slight_count": 138,
+        "serious_count": 49,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 28.12,
+        "fatal_pct": 2.6,
+        "risk_lift": 1.82
+      },
+      "lowest_risk_level": {
+        "value": "Daylight",
+        "count": 8798,
+        "share_pct": 71.44,
+        "slight_count": 7489,
+        "serious_count": 1222,
+        "fatal_count": 87,
+        "severe_or_fatal_pct": 14.88,
+        "fatal_pct": 0.99,
+        "risk_lift": 0.96
+      },
+      "association_score": 25.9
+    },
+    {
+      "feature": "Weather_conditions",
+      "label": "Weather",
+      "group": "Road & Weather",
+      "cramers_v": 0.0323,
+      "mutual_info": 0.0023,
+      "p_value": 0.00042962619787108736,
+      "model_importance": 0.0123,
+      "highest_risk_level": {
+        "value": "Unknown",
+        "count": 292,
+        "share_pct": 2.37,
+        "slight_count": 241,
+        "serious_count": 51,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 17.47,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.13
+      },
+      "lowest_risk_level": {
+        "value": "Raining and Windy",
+        "count": 40,
+        "share_pct": 0.32,
+        "slight_count": 38,
+        "serious_count": 2,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 5.0,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.32
+      },
+      "association_score": 21.6
+    },
+    {
+      "feature": "Area_accident_occured",
+      "label": "Area Type",
+      "group": "When & Where",
+      "cramers_v": 0.0258,
+      "mutual_info": 0.0016,
+      "p_value": 0.019181930736726343,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Outside rural areas",
+        "count": 218,
+        "share_pct": 1.77,
+        "slight_count": 177,
+        "serious_count": 40,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 18.81,
+        "fatal_pct": 0.46,
+        "risk_lift": 1.22
+      },
+      "lowest_risk_level": {
+        "value": "Industrial areas",
+        "count": 456,
+        "share_pct": 3.7,
+        "slight_count": 390,
+        "serious_count": 60,
+        "fatal_count": 6,
+        "severe_or_fatal_pct": 14.47,
+        "fatal_pct": 1.32,
+        "risk_lift": 0.94
+      },
+      "association_score": 12.4
+    },
+    {
+      "feature": "Type_of_vehicle",
+      "label": "Vehicle Type",
+      "group": "Driver & Vehicle",
+      "cramers_v": 0.0229,
+      "mutual_info": 0.002,
+      "p_value": 0.06909268737349046,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Special vehicle",
+        "count": 84,
+        "share_pct": 0.68,
+        "slight_count": 66,
+        "serious_count": 17,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 21.43,
+        "fatal_pct": 1.19,
+        "risk_lift": 1.39
+      },
+      "lowest_risk_level": {
+        "value": "Automobile",
+        "count": 3205,
+        "share_pct": 26.02,
+        "slight_count": 2693,
+        "serious_count": 472,
+        "fatal_count": 40,
+        "severe_or_fatal_pct": 15.98,
+        "fatal_pct": 1.25,
+        "risk_lift": 1.03
+      },
+      "association_score": 12.1
+    },
+    {
+      "feature": "Age_band_of_casualty",
+      "label": "Casualty Age Band",
+      "group": "Additional Context",
+      "cramers_v": 0.0202,
+      "mutual_info": 0.0008,
+      "p_value": 0.028786354282988032,
+      "model_importance": 0.0066,
+      "highest_risk_level": {
+        "value": "5",
+        "count": 244,
+        "share_pct": 1.98,
+        "slight_count": 197,
+        "serious_count": 44,
+        "fatal_count": 3,
+        "severe_or_fatal_pct": 19.26,
+        "fatal_pct": 1.23,
+        "risk_lift": 1.25
+      },
+      "lowest_risk_level": {
+        "value": "Under 18",
+        "count": 1035,
+        "share_pct": 8.4,
+        "slight_count": 896,
+        "serious_count": 126,
+        "fatal_count": 13,
+        "severe_or_fatal_pct": 13.43,
+        "fatal_pct": 1.26,
+        "risk_lift": 0.87
+      },
+      "association_score": 11.8
+    },
+    {
+      "feature": "Cause_of_accident",
+      "label": "Primary Contributing Cause",
+      "group": "Crash Dynamics",
+      "cramers_v": 0.0212,
+      "mutual_info": 0.0019,
+      "p_value": 0.1075290287988518,
+      "model_importance": 0.0002,
+      "highest_risk_level": {
+        "value": "Overspeed",
+        "count": 61,
+        "share_pct": 0.5,
+        "slight_count": 45,
+        "serious_count": 15,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 26.23,
+        "fatal_pct": 1.64,
+        "risk_lift": 1.7
+      },
+      "lowest_risk_level": {
+        "value": "Driving carelessly",
+        "count": 1402,
+        "share_pct": 11.38,
+        "slight_count": 1171,
+        "serious_count": 209,
+        "fatal_count": 22,
+        "severe_or_fatal_pct": 16.48,
+        "fatal_pct": 1.57,
+        "risk_lift": 1.07
+      },
+      "association_score": 11.4
+    },
+    {
+      "feature": "Sex_of_casualty",
+      "label": "Casualty Sex",
+      "group": "Additional Context",
+      "cramers_v": 0.0106,
+      "mutual_info": 0.0003,
+      "p_value": 0.14721414798543986,
+      "model_importance": 0.0125,
+      "highest_risk_level": {
+        "value": "Male",
+        "count": 5253,
+        "share_pct": 42.65,
+        "slight_count": 4404,
+        "serious_count": 768,
+        "fatal_count": 81,
+        "severe_or_fatal_pct": 16.16,
+        "fatal_pct": 1.54,
+        "risk_lift": 1.05
+      },
+      "lowest_risk_level": {
+        "value": "Female",
+        "count": 2620,
+        "share_pct": 21.27,
+        "slight_count": 2230,
+        "serious_count": 361,
+        "fatal_count": 29,
+        "severe_or_fatal_pct": 14.89,
+        "fatal_pct": 1.11,
+        "risk_lift": 0.96
+      },
+      "association_score": 10.0
+    },
+    {
+      "feature": "Driving_experience",
+      "label": "Driving Experience",
+      "group": "Driver & Vehicle",
+      "cramers_v": 0.0175,
+      "mutual_info": 0.0009,
+      "p_value": 0.07580026332840256,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Unknown",
+        "count": 862,
+        "share_pct": 7.0,
+        "slight_count": 719,
+        "serious_count": 129,
+        "fatal_count": 14,
+        "severe_or_fatal_pct": 16.59,
+        "fatal_pct": 1.62,
+        "risk_lift": 1.07
+      },
+      "lowest_risk_level": {
+        "value": "No Licence",
+        "count": 118,
+        "share_pct": 0.96,
+        "slight_count": 105,
+        "serious_count": 13,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 11.02,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.71
+      },
+      "association_score": 8.0
+    },
+    {
+      "feature": "Type_of_collision",
+      "label": "Collision Type",
+      "group": "Crash Dynamics",
+      "cramers_v": 0.0148,
+      "mutual_info": 0.0009,
+      "p_value": 0.17463945991484092,
+      "model_importance": 0.0011,
+      "highest_risk_level": {
+        "value": "Unknown",
+        "count": 169,
+        "share_pct": 1.37,
+        "slight_count": 135,
+        "serious_count": 32,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 20.12,
+        "fatal_pct": 1.18,
+        "risk_lift": 1.3
+      },
+      "lowest_risk_level": {
+        "value": "Other",
+        "count": 26,
+        "share_pct": 0.21,
+        "slight_count": 23,
+        "serious_count": 3,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 11.54,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.75
+      },
+      "association_score": 7.6
+    },
+    {
+      "feature": "Vehicle_driver_relation",
+      "label": "Driver-Vehicle Relation",
+      "group": "Driver & Vehicle",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0002,
+      "p_value": 0.48701256160494155,
+      "model_importance": 0.0108,
+      "highest_risk_level": {
+        "value": "Owner",
+        "count": 1973,
+        "share_pct": 16.02,
+        "slight_count": 1652,
+        "serious_count": 287,
+        "fatal_count": 34,
+        "severe_or_fatal_pct": 16.27,
+        "fatal_pct": 1.72,
+        "risk_lift": 1.05
+      },
+      "lowest_risk_level": {
+        "value": "Other",
+        "count": 123,
+        "share_pct": 1.0,
+        "slight_count": 108,
+        "serious_count": 14,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 12.2,
+        "fatal_pct": 0.81,
+        "risk_lift": 0.79
+      },
+      "association_score": 5.2
+    },
+    {
+      "feature": "Road_surface_conditions",
+      "label": "Road Surface Condition",
+      "group": "Road & Weather",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0003,
+      "p_value": 0.4551747454425168,
+      "model_importance": 0.0095,
+      "highest_risk_level": {
+        "value": "Dry",
+        "count": 9340,
+        "share_pct": 75.84,
+        "slight_count": 7887,
+        "serious_count": 1332,
+        "fatal_count": 121,
+        "severe_or_fatal_pct": 15.56,
+        "fatal_pct": 1.3,
+        "risk_lift": 1.01
+      },
+      "lowest_risk_level": {
+        "value": "Snow",
+        "count": 70,
+        "share_pct": 0.57,
+        "slight_count": 66,
+        "serious_count": 4,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 5.71,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.37
+      },
+      "association_score": 4.8
+    },
+    {
+      "feature": "Road_surface_type",
+      "label": "Road Surface Type",
+      "group": "Road & Weather",
+      "cramers_v": 0.0086,
+      "mutual_info": 0.0006,
+      "p_value": 0.29588718427743516,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Gravel roads",
+        "count": 242,
+        "share_pct": 1.96,
+        "slight_count": 197,
+        "serious_count": 45,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 18.6,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.2
+      },
+      "lowest_risk_level": {
+        "value": "Asphalt roads with some distress",
+        "count": 81,
+        "share_pct": 0.66,
+        "slight_count": 73,
+        "serious_count": 7,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 9.88,
+        "fatal_pct": 1.23,
+        "risk_lift": 0.64
+      },
+      "association_score": 4.2
+    },
+    {
+      "feature": "Lanes_or_Medians",
+      "label": "Lanes & Median",
+      "group": "Road & Weather",
+      "cramers_v": 0.0081,
+      "mutual_info": 0.0006,
+      "p_value": 0.3264776387988122,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Two-way (divided with broken lines road marking)",
+        "count": 4411,
+        "share_pct": 35.82,
+        "slight_count": 3706,
+        "serious_count": 656,
+        "fatal_count": 49,
+        "severe_or_fatal_pct": 15.98,
+        "fatal_pct": 1.11,
+        "risk_lift": 1.04
+      },
+      "lowest_risk_level": {
+        "value": "Unknown",
+        "count": 442,
+        "share_pct": 3.59,
+        "slight_count": 383,
+        "serious_count": 54,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 13.35,
+        "fatal_pct": 1.13,
+        "risk_lift": 0.86
+      },
+      "association_score": 4.1
+    },
+    {
+      "feature": "Road_allignment",
+      "label": "Road Alignment",
+      "group": "Road & Weather",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0006,
+      "p_value": 0.7787244695048792,
+      "model_importance": 0.0064,
+      "highest_risk_level": {
+        "value": "Tangent road with rolling terrain",
+        "count": 37,
+        "share_pct": 0.3,
+        "slight_count": 30,
+        "serious_count": 6,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 18.92,
+        "fatal_pct": 2.7,
+        "risk_lift": 1.23
+      },
+      "lowest_risk_level": {
+        "value": "Gentle horizontal curve",
+        "count": 163,
+        "share_pct": 1.32,
+        "slight_count": 140,
+        "serious_count": 20,
+        "fatal_count": 3,
+        "severe_or_fatal_pct": 14.11,
+        "fatal_pct": 1.84,
+        "risk_lift": 0.91
+      },
+      "association_score": 4.0
+    },
+    {
+      "feature": "Sex_of_driver",
+      "label": "Driver Sex",
+      "group": "Driver & Vehicle",
+      "cramers_v": 0.0077,
+      "mutual_info": 0.0003,
+      "p_value": 0.24359717919636237,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Female",
+        "count": 701,
+        "share_pct": 5.69,
+        "slight_count": 592,
+        "serious_count": 104,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 15.55,
+        "fatal_pct": 0.71,
+        "risk_lift": 1.01
+      },
+      "lowest_risk_level": {
+        "value": "Unknown",
+        "count": 178,
+        "share_pct": 1.45,
+        "slight_count": 159,
+        "serious_count": 18,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 10.67,
+        "fatal_pct": 0.56,
+        "risk_lift": 0.69
+      },
+      "association_score": 3.4
+    },
+    {
+      "feature": "Vehicle_movement",
+      "label": "Vehicle Movement",
+      "group": "Crash Dynamics",
+      "cramers_v": 0.0051,
+      "mutual_info": 0.0008,
+      "p_value": 0.4250927531794625,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Unknown",
+        "count": 396,
+        "share_pct": 3.22,
+        "slight_count": 322,
+        "serious_count": 67,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 18.69,
+        "fatal_pct": 1.77,
+        "risk_lift": 1.21
+      },
+      "lowest_risk_level": {
+        "value": "Going straight",
+        "count": 8158,
+        "share_pct": 66.24,
+        "slight_count": 6922,
+        "serious_count": 1137,
+        "fatal_count": 99,
+        "severe_or_fatal_pct": 15.15,
+        "fatal_pct": 1.21,
+        "risk_lift": 0.98
+      },
+      "association_score": 3.4
+    },
+    {
+      "feature": "Casualty_class",
+      "label": "Casualty Role",
+      "group": "Additional Context",
+      "cramers_v": 0.0044,
+      "mutual_info": 0.0003,
+      "p_value": 0.3722240471047233,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Driver or rider",
+        "count": 4944,
+        "share_pct": 40.14,
+        "slight_count": 4154,
+        "serious_count": 719,
+        "fatal_count": 71,
+        "severe_or_fatal_pct": 15.98,
+        "fatal_pct": 1.44,
+        "risk_lift": 1.04
+      },
+      "lowest_risk_level": {
+        "value": "Unknown",
+        "count": 4443,
+        "share_pct": 36.08,
+        "slight_count": 3781,
+        "serious_count": 614,
+        "fatal_count": 48,
+        "severe_or_fatal_pct": 14.9,
+        "fatal_pct": 1.08,
+        "risk_lift": 0.97
+      },
+      "association_score": 2.2
+    },
+    {
+      "feature": "Owner_of_vehicle",
+      "label": "Vehicle Ownership",
+      "group": "Driver & Vehicle",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0003,
+      "p_value": 0.613757216243878,
+      "model_importance": 0.002,
+      "highest_risk_level": {
+        "value": "Unknown",
+        "count": 482,
+        "share_pct": 3.91,
+        "slight_count": 406,
+        "serious_count": 71,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 15.77,
+        "fatal_pct": 1.04,
+        "risk_lift": 1.02
+      },
+      "lowest_risk_level": {
+        "value": "Organization",
+        "count": 312,
+        "share_pct": 2.53,
+        "slight_count": 270,
+        "serious_count": 38,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 13.46,
+        "fatal_pct": 1.28,
+        "risk_lift": 0.87
+      },
+      "association_score": 1.5
+    },
+    {
+      "feature": "Pedestrian_movement",
+      "label": "Pedestrian Movement",
+      "group": "Crash Dynamics",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0007,
+      "p_value": 0.5804003412240692,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Crossing from driver's nearside",
+        "count": 140,
+        "share_pct": 1.14,
+        "slight_count": 111,
+        "serious_count": 28,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 20.71,
+        "fatal_pct": 0.71,
+        "risk_lift": 1.34
+      },
+      "lowest_risk_level": {
+        "value": "In carriageway, stationary - not crossing (standing or playing)",
+        "count": 46,
+        "share_pct": 0.37,
+        "slight_count": 41,
+        "serious_count": 5,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 10.87,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.7
+      },
+      "association_score": 1.3
+    },
+    {
+      "feature": "Work_of_casuality",
+      "label": "Casualty Occupation",
+      "group": "Additional Context",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0005,
+      "p_value": 0.6326474548672825,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Unemployed",
+        "count": 33,
+        "share_pct": 0.27,
+        "slight_count": 26,
+        "serious_count": 7,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 21.21,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.37
+      },
+      "lowest_risk_level": {
+        "value": "Self-employed",
+        "count": 2044,
+        "share_pct": 16.6,
+        "slight_count": 1743,
+        "serious_count": 274,
+        "fatal_count": 27,
+        "severe_or_fatal_pct": 14.73,
+        "fatal_pct": 1.32,
+        "risk_lift": 0.95
+      },
+      "association_score": 0.9
+    },
+    {
+      "feature": "Defect_of_vehicle",
+      "label": "Vehicle Mechanical Defect",
+      "group": "Driver & Vehicle",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0003,
+      "p_value": 0.4886330496229033,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "7",
+        "count": 76,
+        "share_pct": 0.62,
+        "slight_count": 62,
+        "serious_count": 14,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 18.42,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.19
+      },
+      "lowest_risk_level": {
+        "value": "Unknown",
+        "count": 4427,
+        "share_pct": 35.95,
+        "slight_count": 3776,
+        "serious_count": 598,
+        "fatal_count": 53,
+        "severe_or_fatal_pct": 14.71,
+        "fatal_pct": 1.2,
+        "risk_lift": 0.95
+      },
+      "association_score": 0.6
+    },
+    {
+      "feature": "Educational_level",
+      "label": "Driver Education Level",
+      "group": "Driver & Vehicle",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0002,
+      "p_value": 0.9835223950973,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Above high school",
+        "count": 362,
+        "share_pct": 2.94,
+        "slight_count": 304,
+        "serious_count": 53,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 16.02,
+        "fatal_pct": 1.38,
+        "risk_lift": 1.04
+      },
+      "lowest_risk_level": {
+        "value": "Illiterate",
+        "count": 45,
+        "share_pct": 0.37,
+        "slight_count": 39,
+        "serious_count": 6,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 13.33,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.86
+      },
+      "association_score": 0.4
+    },
+    {
+      "feature": "Service_year_of_vehicle",
+      "label": "Vehicle Age (Service Years)",
+      "group": "Driver & Vehicle",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0002,
+      "p_value": 0.8277760994719556,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Below 1yr",
+        "count": 282,
+        "share_pct": 2.29,
+        "slight_count": 233,
+        "serious_count": 43,
+        "fatal_count": 6,
+        "severe_or_fatal_pct": 17.38,
+        "fatal_pct": 2.13,
+        "risk_lift": 1.13
+      },
+      "lowest_risk_level": {
+        "value": "1-2yr",
+        "count": 827,
+        "share_pct": 6.71,
+        "slight_count": 707,
+        "serious_count": 111,
+        "fatal_count": 9,
+        "severe_or_fatal_pct": 14.51,
+        "fatal_pct": 1.09,
+        "risk_lift": 0.94
+      },
+      "association_score": 0.4
+    },
+    {
+      "feature": "Fitness_of_casuality",
+      "label": "Casualty Physical Fitness",
+      "group": "Additional Context",
+      "cramers_v": 0.0,
+      "mutual_info": 0.0002,
+      "p_value": 0.5800935600960172,
+      "model_importance": 0.0,
+      "highest_risk_level": {
+        "value": "Normal",
+        "count": 9627,
+        "share_pct": 78.17,
+        "slight_count": 8136,
+        "serious_count": 1365,
+        "fatal_count": 126,
+        "severe_or_fatal_pct": 15.49,
+        "fatal_pct": 1.31,
+        "risk_lift": 1.0
+      },
+      "lowest_risk_level": {
+        "value": "Unknown",
+        "count": 2635,
+        "share_pct": 21.39,
+        "slight_count": 2235,
+        "serious_count": 369,
+        "fatal_count": 31,
+        "severe_or_fatal_pct": 15.18,
+        "fatal_pct": 1.18,
+        "risk_lift": 0.98
+      },
+      "association_score": 0.4
+    }
+  ],
+  "factor_breakdowns": {
+    "Day_of_week": [
+      {
+        "value": "Saturday",
+        "count": 1666,
+        "share_pct": 13.53,
+        "slight_count": 1384,
+        "serious_count": 245,
+        "fatal_count": 37,
+        "severe_or_fatal_pct": 16.93,
+        "fatal_pct": 2.22,
+        "risk_lift": 1.1
+      },
+      {
+        "value": "Friday",
+        "count": 2041,
+        "share_pct": 16.57,
+        "slight_count": 1712,
+        "serious_count": 313,
+        "fatal_count": 16,
+        "severe_or_fatal_pct": 16.12,
+        "fatal_pct": 0.78,
+        "risk_lift": 1.04
+      },
+      {
+        "value": "Thursday",
+        "count": 1851,
+        "share_pct": 15.03,
+        "slight_count": 1557,
+        "serious_count": 272,
+        "fatal_count": 22,
+        "severe_or_fatal_pct": 15.88,
+        "fatal_pct": 1.19,
+        "risk_lift": 1.03
+      },
+      {
+        "value": "Tuesday",
+        "count": 1770,
+        "share_pct": 14.37,
+        "slight_count": 1496,
+        "serious_count": 257,
+        "fatal_count": 17,
+        "severe_or_fatal_pct": 15.48,
+        "fatal_pct": 0.96,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "Sunday",
+        "count": 1467,
+        "share_pct": 11.91,
+        "slight_count": 1242,
+        "serious_count": 190,
+        "fatal_count": 35,
+        "severe_or_fatal_pct": 15.34,
+        "fatal_pct": 2.39,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "Wednesday",
+        "count": 1840,
+        "share_pct": 14.94,
+        "slight_count": 1559,
+        "serious_count": 262,
+        "fatal_count": 19,
+        "severe_or_fatal_pct": 15.27,
+        "fatal_pct": 1.03,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "Monday",
+        "count": 1681,
+        "share_pct": 13.65,
+        "slight_count": 1465,
+        "serious_count": 204,
+        "fatal_count": 12,
+        "severe_or_fatal_pct": 12.85,
+        "fatal_pct": 0.71,
+        "risk_lift": 0.83
+      }
+    ],
+    "Age_band_of_driver": [
+      {
+        "value": "Under 18",
+        "count": 825,
+        "share_pct": 6.7,
+        "slight_count": 644,
+        "serious_count": 169,
+        "fatal_count": 12,
+        "severe_or_fatal_pct": 21.94,
+        "fatal_pct": 1.45,
+        "risk_lift": 1.42
+      },
+      {
+        "value": "Over 51",
+        "count": 1585,
+        "share_pct": 12.87,
+        "slight_count": 1304,
+        "serious_count": 257,
+        "fatal_count": 24,
+        "severe_or_fatal_pct": 17.73,
+        "fatal_pct": 1.51,
+        "risk_lift": 1.15
+      },
+      {
+        "value": "18-30",
+        "count": 4271,
+        "share_pct": 34.68,
+        "slight_count": 3605,
+        "serious_count": 604,
+        "fatal_count": 62,
+        "severe_or_fatal_pct": 15.59,
+        "fatal_pct": 1.45,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "31-50",
+        "count": 4087,
+        "share_pct": 33.18,
+        "slight_count": 3492,
+        "serious_count": 541,
+        "fatal_count": 54,
+        "severe_or_fatal_pct": 14.56,
+        "fatal_pct": 1.32,
+        "risk_lift": 0.94
+      },
+      {
+        "value": "Unknown",
+        "count": 1548,
+        "share_pct": 12.57,
+        "slight_count": 1370,
+        "serious_count": 172,
+        "fatal_count": 6,
+        "severe_or_fatal_pct": 11.5,
+        "fatal_pct": 0.39,
+        "risk_lift": 0.74
+      }
+    ],
+    "Sex_of_driver": [
+      {
+        "value": "Female",
+        "count": 701,
+        "share_pct": 5.69,
+        "slight_count": 592,
+        "serious_count": 104,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 15.55,
+        "fatal_pct": 0.71,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "Male",
+        "count": 11437,
+        "share_pct": 92.86,
+        "slight_count": 9664,
+        "serious_count": 1621,
+        "fatal_count": 152,
+        "severe_or_fatal_pct": 15.5,
+        "fatal_pct": 1.33,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "Unknown",
+        "count": 178,
+        "share_pct": 1.45,
+        "slight_count": 159,
+        "serious_count": 18,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 10.67,
+        "fatal_pct": 0.56,
+        "risk_lift": 0.69
+      }
+    ],
+    "Educational_level": [
+      {
+        "value": "Above high school",
+        "count": 362,
+        "share_pct": 2.94,
+        "slight_count": 304,
+        "serious_count": 53,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 16.02,
+        "fatal_pct": 1.38,
+        "risk_lift": 1.04
+      },
+      {
+        "value": "Unknown",
+        "count": 841,
+        "share_pct": 6.83,
+        "slight_count": 708,
+        "serious_count": 119,
+        "fatal_count": 14,
+        "severe_or_fatal_pct": 15.81,
+        "fatal_pct": 1.66,
+        "risk_lift": 1.02
+      },
+      {
+        "value": "Elementary school",
+        "count": 2163,
+        "share_pct": 17.56,
+        "slight_count": 1825,
+        "serious_count": 314,
+        "fatal_count": 24,
+        "severe_or_fatal_pct": 15.63,
+        "fatal_pct": 1.11,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "Junior high school",
+        "count": 7619,
+        "share_pct": 61.86,
+        "slight_count": 6439,
+        "serious_count": 1083,
+        "fatal_count": 97,
+        "severe_or_fatal_pct": 15.49,
+        "fatal_pct": 1.27,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "High school",
+        "count": 1110,
+        "share_pct": 9.01,
+        "slight_count": 949,
+        "serious_count": 146,
+        "fatal_count": 15,
+        "severe_or_fatal_pct": 14.5,
+        "fatal_pct": 1.35,
+        "risk_lift": 0.94
+      },
+      {
+        "value": "Writing & reading",
+        "count": 176,
+        "share_pct": 1.43,
+        "slight_count": 151,
+        "serious_count": 22,
+        "fatal_count": 3,
+        "severe_or_fatal_pct": 14.2,
+        "fatal_pct": 1.7,
+        "risk_lift": 0.92
+      },
+      {
+        "value": "Illiterate",
+        "count": 45,
+        "share_pct": 0.37,
+        "slight_count": 39,
+        "serious_count": 6,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 13.33,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.86
+      }
+    ],
+    "Vehicle_driver_relation": [
+      {
+        "value": "Owner",
+        "count": 1973,
+        "share_pct": 16.02,
+        "slight_count": 1652,
+        "serious_count": 287,
+        "fatal_count": 34,
+        "severe_or_fatal_pct": 16.27,
+        "fatal_pct": 1.72,
+        "risk_lift": 1.05
+      },
+      {
+        "value": "Unknown",
+        "count": 593,
+        "share_pct": 4.81,
+        "slight_count": 499,
+        "serious_count": 85,
+        "fatal_count": 9,
+        "severe_or_fatal_pct": 15.85,
+        "fatal_pct": 1.52,
+        "risk_lift": 1.03
+      },
+      {
+        "value": "Employee",
+        "count": 9627,
+        "share_pct": 78.17,
+        "slight_count": 8156,
+        "serious_count": 1357,
+        "fatal_count": 114,
+        "severe_or_fatal_pct": 15.28,
+        "fatal_pct": 1.18,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "Other",
+        "count": 123,
+        "share_pct": 1.0,
+        "slight_count": 108,
+        "serious_count": 14,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 12.2,
+        "fatal_pct": 0.81,
+        "risk_lift": 0.79
+      }
+    ],
+    "Driving_experience": [
+      {
+        "value": "Unknown",
+        "count": 862,
+        "share_pct": 7.0,
+        "slight_count": 719,
+        "serious_count": 129,
+        "fatal_count": 14,
+        "severe_or_fatal_pct": 16.59,
+        "fatal_pct": 1.62,
+        "risk_lift": 1.07
+      },
+      {
+        "value": "2-5yr",
+        "count": 2613,
+        "share_pct": 21.22,
+        "slight_count": 2186,
+        "serious_count": 381,
+        "fatal_count": 46,
+        "severe_or_fatal_pct": 16.34,
+        "fatal_pct": 1.76,
+        "risk_lift": 1.06
+      },
+      {
+        "value": "Below 1yr",
+        "count": 1342,
+        "share_pct": 10.9,
+        "slight_count": 1128,
+        "serious_count": 207,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 15.95,
+        "fatal_pct": 0.52,
+        "risk_lift": 1.03
+      },
+      {
+        "value": "Above 10yr",
+        "count": 2262,
+        "share_pct": 18.37,
+        "slight_count": 1910,
+        "serious_count": 323,
+        "fatal_count": 29,
+        "severe_or_fatal_pct": 15.56,
+        "fatal_pct": 1.28,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "5-10yr",
+        "count": 3363,
+        "share_pct": 27.31,
+        "slight_count": 2860,
+        "serious_count": 462,
+        "fatal_count": 41,
+        "severe_or_fatal_pct": 14.96,
+        "fatal_pct": 1.22,
+        "risk_lift": 0.97
+      },
+      {
+        "value": "1-2yr",
+        "count": 1756,
+        "share_pct": 14.26,
+        "slight_count": 1507,
+        "serious_count": 228,
+        "fatal_count": 21,
+        "severe_or_fatal_pct": 14.18,
+        "fatal_pct": 1.2,
+        "risk_lift": 0.92
+      },
+      {
+        "value": "No Licence",
+        "count": 118,
+        "share_pct": 0.96,
+        "slight_count": 105,
+        "serious_count": 13,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 11.02,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.71
+      }
+    ],
+    "Type_of_vehicle": [
+      {
+        "value": "Special vehicle",
+        "count": 84,
+        "share_pct": 0.68,
+        "slight_count": 66,
+        "serious_count": 17,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 21.43,
+        "fatal_pct": 1.19,
+        "risk_lift": 1.39
+      },
+      {
+        "value": "Lorry (11-40Q)",
+        "count": 541,
+        "share_pct": 4.39,
+        "slight_count": 435,
+        "serious_count": 99,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 19.59,
+        "fatal_pct": 1.29,
+        "risk_lift": 1.27
+      },
+      {
+        "value": "Long lorry",
+        "count": 383,
+        "share_pct": 3.11,
+        "slight_count": 312,
+        "serious_count": 67,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 18.54,
+        "fatal_pct": 1.04,
+        "risk_lift": 1.2
+      },
+      {
+        "value": "Pick up upto 10Q",
+        "count": 811,
+        "share_pct": 6.58,
+        "slight_count": 664,
+        "serious_count": 132,
+        "fatal_count": 15,
+        "severe_or_fatal_pct": 18.13,
+        "fatal_pct": 1.85,
+        "risk_lift": 1.17
+      },
+      {
+        "value": "Motorcycle",
+        "count": 177,
+        "share_pct": 1.44,
+        "slight_count": 145,
+        "serious_count": 29,
+        "fatal_count": 3,
+        "severe_or_fatal_pct": 18.08,
+        "fatal_pct": 1.69,
+        "risk_lift": 1.17
+      },
+      {
+        "value": "Public (13-45 seats)",
+        "count": 532,
+        "share_pct": 4.32,
+        "slight_count": 437,
+        "serious_count": 84,
+        "fatal_count": 11,
+        "severe_or_fatal_pct": 17.86,
+        "fatal_pct": 2.07,
+        "risk_lift": 1.16
+      },
+      {
+        "value": "Turbo",
+        "count": 46,
+        "share_pct": 0.37,
+        "slight_count": 38,
+        "serious_count": 8,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 17.39,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.13
+      },
+      {
+        "value": "Automobile",
+        "count": 3205,
+        "share_pct": 26.02,
+        "slight_count": 2693,
+        "serious_count": 472,
+        "fatal_count": 40,
+        "severe_or_fatal_pct": 15.98,
+        "fatal_pct": 1.25,
+        "risk_lift": 1.03
+      }
+    ],
+    "Owner_of_vehicle": [
+      {
+        "value": "Unknown",
+        "count": 482,
+        "share_pct": 3.91,
+        "slight_count": 406,
+        "serious_count": 71,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 15.77,
+        "fatal_pct": 1.04,
+        "risk_lift": 1.02
+      },
+      {
+        "value": "Owner",
+        "count": 10459,
+        "share_pct": 84.92,
+        "slight_count": 8824,
+        "serious_count": 1502,
+        "fatal_count": 133,
+        "severe_or_fatal_pct": 15.63,
+        "fatal_pct": 1.27,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "Governmental",
+        "count": 1041,
+        "share_pct": 8.45,
+        "slight_count": 894,
+        "serious_count": 131,
+        "fatal_count": 16,
+        "severe_or_fatal_pct": 14.12,
+        "fatal_pct": 1.54,
+        "risk_lift": 0.91
+      },
+      {
+        "value": "Organization",
+        "count": 312,
+        "share_pct": 2.53,
+        "slight_count": 270,
+        "serious_count": 38,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 13.46,
+        "fatal_pct": 1.28,
+        "risk_lift": 0.87
+      }
+    ],
+    "Service_year_of_vehicle": [
+      {
+        "value": "Below 1yr",
+        "count": 282,
+        "share_pct": 2.29,
+        "slight_count": 233,
+        "serious_count": 43,
+        "fatal_count": 6,
+        "severe_or_fatal_pct": 17.38,
+        "fatal_pct": 2.13,
+        "risk_lift": 1.13
+      },
+      {
+        "value": "5-10yrs",
+        "count": 1280,
+        "share_pct": 10.39,
+        "slight_count": 1073,
+        "serious_count": 191,
+        "fatal_count": 16,
+        "severe_or_fatal_pct": 16.17,
+        "fatal_pct": 1.25,
+        "risk_lift": 1.05
+      },
+      {
+        "value": "2-5yrs",
+        "count": 1792,
+        "share_pct": 14.55,
+        "slight_count": 1511,
+        "serious_count": 253,
+        "fatal_count": 28,
+        "severe_or_fatal_pct": 15.68,
+        "fatal_pct": 1.56,
+        "risk_lift": 1.02
+      },
+      {
+        "value": "Unknown",
+        "count": 6811,
+        "share_pct": 55.3,
+        "slight_count": 5765,
+        "serious_count": 959,
+        "fatal_count": 87,
+        "severe_or_fatal_pct": 15.36,
+        "fatal_pct": 1.28,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "Above 10yr",
+        "count": 1324,
+        "share_pct": 10.75,
+        "slight_count": 1126,
+        "serious_count": 186,
+        "fatal_count": 12,
+        "severe_or_fatal_pct": 14.95,
+        "fatal_pct": 0.91,
+        "risk_lift": 0.97
+      },
+      {
+        "value": "1-2yr",
+        "count": 827,
+        "share_pct": 6.71,
+        "slight_count": 707,
+        "serious_count": 111,
+        "fatal_count": 9,
+        "severe_or_fatal_pct": 14.51,
+        "fatal_pct": 1.09,
+        "risk_lift": 0.94
+      }
+    ],
+    "Defect_of_vehicle": [
+      {
+        "value": "7",
+        "count": 76,
+        "share_pct": 0.62,
+        "slight_count": 62,
+        "serious_count": 14,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 18.42,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.19
+      },
+      {
+        "value": "5",
+        "count": 36,
+        "share_pct": 0.29,
+        "slight_count": 30,
+        "serious_count": 6,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 16.67,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.08
+      },
+      {
+        "value": "No defect",
+        "count": 7777,
+        "share_pct": 63.15,
+        "slight_count": 6547,
+        "serious_count": 1125,
+        "fatal_count": 105,
+        "severe_or_fatal_pct": 15.82,
+        "fatal_pct": 1.35,
+        "risk_lift": 1.02
+      },
+      {
+        "value": "Unknown",
+        "count": 4427,
+        "share_pct": 35.95,
+        "slight_count": 3776,
+        "serious_count": 598,
+        "fatal_count": 53,
+        "severe_or_fatal_pct": 14.71,
+        "fatal_pct": 1.2,
+        "risk_lift": 0.95
+      }
+    ],
+    "Area_accident_occured": [
+      {
+        "value": "Outside rural areas",
+        "count": 218,
+        "share_pct": 1.77,
+        "slight_count": 177,
+        "serious_count": 40,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 18.81,
+        "fatal_pct": 0.46,
+        "risk_lift": 1.22
+      },
+      {
+        "value": "Residential areas",
+        "count": 2060,
+        "share_pct": 16.73,
+        "slight_count": 1699,
+        "serious_count": 324,
+        "fatal_count": 37,
+        "severe_or_fatal_pct": 17.52,
+        "fatal_pct": 1.8,
+        "risk_lift": 1.14
+      },
+      {
+        "value": "Market areas",
+        "count": 63,
+        "share_pct": 0.51,
+        "slight_count": 53,
+        "serious_count": 7,
+        "fatal_count": 3,
+        "severe_or_fatal_pct": 15.87,
+        "fatal_pct": 4.76,
+        "risk_lift": 1.03
+      },
+      {
+        "value": "Unknown",
+        "count": 261,
+        "share_pct": 2.12,
+        "slight_count": 220,
+        "serious_count": 36,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 15.71,
+        "fatal_pct": 1.92,
+        "risk_lift": 1.02
+      },
+      {
+        "value": "Other",
+        "count": 3819,
+        "share_pct": 31.01,
+        "slight_count": 3230,
+        "serious_count": 546,
+        "fatal_count": 43,
+        "severe_or_fatal_pct": 15.42,
+        "fatal_pct": 1.13,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "Office areas",
+        "count": 3451,
+        "share_pct": 28.02,
+        "slight_count": 2937,
+        "serious_count": 475,
+        "fatal_count": 39,
+        "severe_or_fatal_pct": 14.89,
+        "fatal_pct": 1.13,
+        "risk_lift": 0.96
+      },
+      {
+        "value": "Recreational areas",
+        "count": 328,
+        "share_pct": 2.66,
+        "slight_count": 280,
+        "serious_count": 40,
+        "fatal_count": 8,
+        "severe_or_fatal_pct": 14.63,
+        "fatal_pct": 2.44,
+        "risk_lift": 0.95
+      },
+      {
+        "value": "Industrial areas",
+        "count": 456,
+        "share_pct": 3.7,
+        "slight_count": 390,
+        "serious_count": 60,
+        "fatal_count": 6,
+        "severe_or_fatal_pct": 14.47,
+        "fatal_pct": 1.32,
+        "risk_lift": 0.94
+      }
+    ],
+    "Lanes_or_Medians": [
+      {
+        "value": "Two-way (divided with broken lines road marking)",
+        "count": 4411,
+        "share_pct": 35.82,
+        "slight_count": 3706,
+        "serious_count": 656,
+        "fatal_count": 49,
+        "severe_or_fatal_pct": 15.98,
+        "fatal_pct": 1.11,
+        "risk_lift": 1.04
+      },
+      {
+        "value": "other",
+        "count": 1660,
+        "share_pct": 13.48,
+        "slight_count": 1396,
+        "serious_count": 242,
+        "fatal_count": 22,
+        "severe_or_fatal_pct": 15.9,
+        "fatal_pct": 1.33,
+        "risk_lift": 1.03
+      },
+      {
+        "value": "Two-way (divided with solid lines road marking)",
+        "count": 142,
+        "share_pct": 1.15,
+        "slight_count": 120,
+        "serious_count": 21,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 15.49,
+        "fatal_pct": 0.7,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "Undivided Two way",
+        "count": 3796,
+        "share_pct": 30.82,
+        "slight_count": 3210,
+        "serious_count": 524,
+        "fatal_count": 62,
+        "severe_or_fatal_pct": 15.44,
+        "fatal_pct": 1.63,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "One way",
+        "count": 845,
+        "share_pct": 6.86,
+        "slight_count": 719,
+        "serious_count": 114,
+        "fatal_count": 12,
+        "severe_or_fatal_pct": 14.91,
+        "fatal_pct": 1.42,
+        "risk_lift": 0.97
+      },
+      {
+        "value": "Double carriageway (median)",
+        "count": 1020,
+        "share_pct": 8.28,
+        "slight_count": 881,
+        "serious_count": 132,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 13.63,
+        "fatal_pct": 0.69,
+        "risk_lift": 0.88
+      },
+      {
+        "value": "Unknown",
+        "count": 442,
+        "share_pct": 3.59,
+        "slight_count": 383,
+        "serious_count": 54,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 13.35,
+        "fatal_pct": 1.13,
+        "risk_lift": 0.86
+      }
+    ],
+    "Road_allignment": [
+      {
+        "value": "Tangent road with rolling terrain",
+        "count": 37,
+        "share_pct": 0.3,
+        "slight_count": 30,
+        "serious_count": 6,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 18.92,
+        "fatal_pct": 2.7,
+        "risk_lift": 1.23
+      },
+      {
+        "value": "Unknown",
+        "count": 142,
+        "share_pct": 1.15,
+        "slight_count": 118,
+        "serious_count": 22,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 16.9,
+        "fatal_pct": 1.41,
+        "risk_lift": 1.09
+      },
+      {
+        "value": "Tangent road with mountainous terrain and",
+        "count": 396,
+        "share_pct": 3.22,
+        "slight_count": 331,
+        "serious_count": 61,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 16.41,
+        "fatal_pct": 1.01,
+        "risk_lift": 1.06
+      },
+      {
+        "value": "Sharp reverse curve",
+        "count": 57,
+        "share_pct": 0.46,
+        "slight_count": 48,
+        "serious_count": 9,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 15.79,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.02
+      },
+      {
+        "value": "Tangent road with mild grade and flat terrain",
+        "count": 501,
+        "share_pct": 4.07,
+        "slight_count": 422,
+        "serious_count": 77,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 15.77,
+        "fatal_pct": 0.4,
+        "risk_lift": 1.02
+      },
+      {
+        "value": "Steep grade downward with mountainous terrain",
+        "count": 429,
+        "share_pct": 3.48,
+        "slight_count": 362,
+        "serious_count": 63,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 15.62,
+        "fatal_pct": 0.93,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "Tangent road with flat terrain",
+        "count": 10459,
+        "share_pct": 84.92,
+        "slight_count": 8853,
+        "serious_count": 1466,
+        "fatal_count": 140,
+        "severe_or_fatal_pct": 15.36,
+        "fatal_pct": 1.34,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "Gentle horizontal curve",
+        "count": 163,
+        "share_pct": 1.32,
+        "slight_count": 140,
+        "serious_count": 20,
+        "fatal_count": 3,
+        "severe_or_fatal_pct": 14.11,
+        "fatal_pct": 1.84,
+        "risk_lift": 0.91
+      }
+    ],
+    "Types_of_Junction": [
+      {
+        "value": "Other",
+        "count": 445,
+        "share_pct": 3.61,
+        "slight_count": 360,
+        "serious_count": 83,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 19.1,
+        "fatal_pct": 0.45,
+        "risk_lift": 1.24
+      },
+      {
+        "value": "Unknown",
+        "count": 1078,
+        "share_pct": 8.75,
+        "slight_count": 891,
+        "serious_count": 168,
+        "fatal_count": 19,
+        "severe_or_fatal_pct": 17.35,
+        "fatal_pct": 1.76,
+        "risk_lift": 1.12
+      },
+      {
+        "value": "No junction",
+        "count": 3837,
+        "share_pct": 31.15,
+        "slight_count": 3185,
+        "serious_count": 581,
+        "fatal_count": 71,
+        "severe_or_fatal_pct": 16.99,
+        "fatal_pct": 1.85,
+        "risk_lift": 1.1
+      },
+      {
+        "value": "O Shape",
+        "count": 164,
+        "share_pct": 1.33,
+        "slight_count": 137,
+        "serious_count": 26,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 16.46,
+        "fatal_pct": 0.61,
+        "risk_lift": 1.07
+      },
+      {
+        "value": "Y Shape",
+        "count": 4543,
+        "share_pct": 36.89,
+        "slight_count": 3857,
+        "serious_count": 633,
+        "fatal_count": 53,
+        "severe_or_fatal_pct": 15.1,
+        "fatal_pct": 1.17,
+        "risk_lift": 0.98
+      },
+      {
+        "value": "Crossing",
+        "count": 2177,
+        "share_pct": 17.68,
+        "slight_count": 1920,
+        "serious_count": 245,
+        "fatal_count": 12,
+        "severe_or_fatal_pct": 11.81,
+        "fatal_pct": 0.55,
+        "risk_lift": 0.76
+      },
+      {
+        "value": "T Shape",
+        "count": 60,
+        "share_pct": 0.49,
+        "slight_count": 53,
+        "serious_count": 7,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 11.67,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.76
+      }
+    ],
+    "Road_surface_type": [
+      {
+        "value": "Gravel roads",
+        "count": 242,
+        "share_pct": 1.96,
+        "slight_count": 197,
+        "serious_count": 45,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 18.6,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.2
+      },
+      {
+        "value": "Other",
+        "count": 167,
+        "share_pct": 1.36,
+        "slight_count": 140,
+        "serious_count": 26,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 16.17,
+        "fatal_pct": 0.6,
+        "risk_lift": 1.05
+      },
+      {
+        "value": "Earth roads",
+        "count": 358,
+        "share_pct": 2.91,
+        "slight_count": 302,
+        "serious_count": 49,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 15.64,
+        "fatal_pct": 1.96,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "Asphalt roads",
+        "count": 11296,
+        "share_pct": 91.72,
+        "slight_count": 9555,
+        "serious_count": 1593,
+        "fatal_count": 148,
+        "severe_or_fatal_pct": 15.41,
+        "fatal_pct": 1.31,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "Unknown",
+        "count": 172,
+        "share_pct": 1.4,
+        "slight_count": 148,
+        "serious_count": 23,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 13.95,
+        "fatal_pct": 0.58,
+        "risk_lift": 0.9
+      },
+      {
+        "value": "Asphalt roads with some distress",
+        "count": 81,
+        "share_pct": 0.66,
+        "slight_count": 73,
+        "serious_count": 7,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 9.88,
+        "fatal_pct": 1.23,
+        "risk_lift": 0.64
+      }
+    ],
+    "Road_surface_conditions": [
+      {
+        "value": "Dry",
+        "count": 9340,
+        "share_pct": 75.84,
+        "slight_count": 7887,
+        "serious_count": 1332,
+        "fatal_count": 121,
+        "severe_or_fatal_pct": 15.56,
+        "fatal_pct": 1.3,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "Wet or damp",
+        "count": 2904,
+        "share_pct": 23.58,
+        "slight_count": 2460,
+        "serious_count": 407,
+        "fatal_count": 37,
+        "severe_or_fatal_pct": 15.29,
+        "fatal_pct": 1.27,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "Snow",
+        "count": 70,
+        "share_pct": 0.57,
+        "slight_count": 66,
+        "serious_count": 4,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 5.71,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.37
+      }
+    ],
+    "Light_conditions": [
+      {
+        "value": "Darkness - no lighting",
+        "count": 192,
+        "share_pct": 1.56,
+        "slight_count": 138,
+        "serious_count": 49,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 28.12,
+        "fatal_pct": 2.6,
+        "risk_lift": 1.82
+      },
+      {
+        "value": "Darkness - lights unlit",
+        "count": 40,
+        "share_pct": 0.32,
+        "slight_count": 33,
+        "serious_count": 7,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 17.5,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.13
+      },
+      {
+        "value": "Darkness - lights lit",
+        "count": 3286,
+        "share_pct": 26.68,
+        "slight_count": 2755,
+        "serious_count": 465,
+        "fatal_count": 66,
+        "severe_or_fatal_pct": 16.16,
+        "fatal_pct": 2.01,
+        "risk_lift": 1.05
+      },
+      {
+        "value": "Daylight",
+        "count": 8798,
+        "share_pct": 71.44,
+        "slight_count": 7489,
+        "serious_count": 1222,
+        "fatal_count": 87,
+        "severe_or_fatal_pct": 14.88,
+        "fatal_pct": 0.99,
+        "risk_lift": 0.96
+      }
+    ],
+    "Weather_conditions": [
+      {
+        "value": "Unknown",
+        "count": 292,
+        "share_pct": 2.37,
+        "slight_count": 241,
+        "serious_count": 51,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 17.47,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.13
+      },
+      {
+        "value": "Windy",
+        "count": 98,
+        "share_pct": 0.8,
+        "slight_count": 82,
+        "serious_count": 16,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 16.33,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.06
+      },
+      {
+        "value": "Normal",
+        "count": 10063,
+        "share_pct": 81.71,
+        "slight_count": 8454,
+        "serious_count": 1474,
+        "fatal_count": 135,
+        "severe_or_fatal_pct": 15.99,
+        "fatal_pct": 1.34,
+        "risk_lift": 1.04
+      },
+      {
+        "value": "Raining",
+        "count": 1331,
+        "share_pct": 10.81,
+        "slight_count": 1150,
+        "serious_count": 158,
+        "fatal_count": 23,
+        "severe_or_fatal_pct": 13.6,
+        "fatal_pct": 1.73,
+        "risk_lift": 0.88
+      },
+      {
+        "value": "Other",
+        "count": 296,
+        "share_pct": 2.4,
+        "slight_count": 268,
+        "serious_count": 28,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 9.46,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.61
+      },
+      {
+        "value": "Snow",
+        "count": 61,
+        "share_pct": 0.5,
+        "slight_count": 56,
+        "serious_count": 5,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 8.2,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.53
+      },
+      {
+        "value": "Cloudy",
+        "count": 125,
+        "share_pct": 1.01,
+        "slight_count": 117,
+        "serious_count": 8,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 6.4,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.41
+      },
+      {
+        "value": "Raining and Windy",
+        "count": 40,
+        "share_pct": 0.32,
+        "slight_count": 38,
+        "serious_count": 2,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 5.0,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.32
+      }
+    ],
+    "Type_of_collision": [
+      {
+        "value": "Unknown",
+        "count": 169,
+        "share_pct": 1.37,
+        "slight_count": 135,
+        "serious_count": 32,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 20.12,
+        "fatal_pct": 1.18,
+        "risk_lift": 1.3
+      },
+      {
+        "value": "Collision with pedestrians",
+        "count": 896,
+        "share_pct": 7.28,
+        "slight_count": 733,
+        "serious_count": 141,
+        "fatal_count": 22,
+        "severe_or_fatal_pct": 18.19,
+        "fatal_pct": 2.46,
+        "risk_lift": 1.18
+      },
+      {
+        "value": "Collision with animals",
+        "count": 171,
+        "share_pct": 1.39,
+        "slight_count": 142,
+        "serious_count": 27,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 16.96,
+        "fatal_pct": 1.17,
+        "risk_lift": 1.1
+      },
+      {
+        "value": "Collision with roadside objects",
+        "count": 1786,
+        "share_pct": 14.5,
+        "slight_count": 1490,
+        "serious_count": 272,
+        "fatal_count": 24,
+        "severe_or_fatal_pct": 16.57,
+        "fatal_pct": 1.34,
+        "risk_lift": 1.07
+      },
+      {
+        "value": "Vehicle with vehicle collision",
+        "count": 8774,
+        "share_pct": 71.24,
+        "slight_count": 7467,
+        "serious_count": 1203,
+        "fatal_count": 104,
+        "severe_or_fatal_pct": 14.9,
+        "fatal_pct": 1.19,
+        "risk_lift": 0.97
+      },
+      {
+        "value": "Rollover",
+        "count": 397,
+        "share_pct": 3.22,
+        "slight_count": 339,
+        "serious_count": 54,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 14.61,
+        "fatal_pct": 1.01,
+        "risk_lift": 0.95
+      },
+      {
+        "value": "Fall from vehicles",
+        "count": 34,
+        "share_pct": 0.28,
+        "slight_count": 30,
+        "serious_count": 4,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 11.76,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.76
+      },
+      {
+        "value": "Other",
+        "count": 26,
+        "share_pct": 0.21,
+        "slight_count": 23,
+        "serious_count": 3,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 11.54,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.75
+      }
+    ],
+    "Number_of_vehicles_involved": [
+      {
+        "value": "1",
+        "count": 1996,
+        "share_pct": 16.21,
+        "slight_count": 1434,
+        "serious_count": 519,
+        "fatal_count": 43,
+        "severe_or_fatal_pct": 28.16,
+        "fatal_pct": 2.15,
+        "risk_lift": 1.82
+      },
+      {
+        "value": "3",
+        "count": 1568,
+        "share_pct": 12.73,
+        "slight_count": 1347,
+        "serious_count": 210,
+        "fatal_count": 11,
+        "severe_or_fatal_pct": 14.09,
+        "fatal_pct": 0.7,
+        "risk_lift": 0.91
+      },
+      {
+        "value": "2",
+        "count": 8340,
+        "share_pct": 67.72,
+        "slight_count": 7273,
+        "serious_count": 963,
+        "fatal_count": 104,
+        "severe_or_fatal_pct": 12.79,
+        "fatal_pct": 1.25,
+        "risk_lift": 0.83
+      },
+      {
+        "value": "4+",
+        "count": 412,
+        "share_pct": 3.35,
+        "slight_count": 361,
+        "serious_count": 51,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 12.38,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.8
+      }
+    ],
+    "Number_of_casualties": [
+      {
+        "value": "4+",
+        "count": 720,
+        "share_pct": 5.85,
+        "slight_count": 565,
+        "serious_count": 105,
+        "fatal_count": 50,
+        "severe_or_fatal_pct": 21.53,
+        "fatal_pct": 6.94,
+        "risk_lift": 1.39
+      },
+      {
+        "value": "1",
+        "count": 8397,
+        "share_pct": 68.18,
+        "slight_count": 7107,
+        "serious_count": 1222,
+        "fatal_count": 68,
+        "severe_or_fatal_pct": 15.36,
+        "fatal_pct": 0.81,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "3",
+        "count": 909,
+        "share_pct": 7.38,
+        "slight_count": 777,
+        "serious_count": 116,
+        "fatal_count": 16,
+        "severe_or_fatal_pct": 14.52,
+        "fatal_pct": 1.76,
+        "risk_lift": 0.94
+      },
+      {
+        "value": "2",
+        "count": 2290,
+        "share_pct": 18.59,
+        "slight_count": 1966,
+        "serious_count": 300,
+        "fatal_count": 24,
+        "severe_or_fatal_pct": 14.15,
+        "fatal_pct": 1.05,
+        "risk_lift": 0.92
+      }
+    ],
+    "Vehicle_movement": [
+      {
+        "value": "Unknown",
+        "count": 396,
+        "share_pct": 3.22,
+        "slight_count": 322,
+        "serious_count": 67,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 18.69,
+        "fatal_pct": 1.77,
+        "risk_lift": 1.21
+      },
+      {
+        "value": "Stopping",
+        "count": 61,
+        "share_pct": 0.5,
+        "slight_count": 50,
+        "serious_count": 10,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 18.03,
+        "fatal_pct": 1.64,
+        "risk_lift": 1.17
+      },
+      {
+        "value": "U-Turn",
+        "count": 50,
+        "share_pct": 0.41,
+        "slight_count": 41,
+        "serious_count": 9,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 18.0,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.17
+      },
+      {
+        "value": "Turnover",
+        "count": 489,
+        "share_pct": 3.97,
+        "slight_count": 405,
+        "serious_count": 77,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 17.18,
+        "fatal_pct": 1.43,
+        "risk_lift": 1.11
+      },
+      {
+        "value": "Reversing",
+        "count": 563,
+        "share_pct": 4.57,
+        "slight_count": 469,
+        "serious_count": 87,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 16.7,
+        "fatal_pct": 1.24,
+        "risk_lift": 1.08
+      },
+      {
+        "value": "Moving Backward",
+        "count": 985,
+        "share_pct": 8.0,
+        "slight_count": 831,
+        "serious_count": 142,
+        "fatal_count": 12,
+        "severe_or_fatal_pct": 15.63,
+        "fatal_pct": 1.22,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "Entering a junction",
+        "count": 193,
+        "share_pct": 1.57,
+        "slight_count": 163,
+        "serious_count": 26,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 15.54,
+        "fatal_pct": 2.07,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "Going straight",
+        "count": 8158,
+        "share_pct": 66.24,
+        "slight_count": 6922,
+        "serious_count": 1137,
+        "fatal_count": 99,
+        "severe_or_fatal_pct": 15.15,
+        "fatal_pct": 1.21,
+        "risk_lift": 0.98
+      }
+    ],
+    "Casualty_class": [
+      {
+        "value": "Driver or rider",
+        "count": 4944,
+        "share_pct": 40.14,
+        "slight_count": 4154,
+        "serious_count": 719,
+        "fatal_count": 71,
+        "severe_or_fatal_pct": 15.98,
+        "fatal_pct": 1.44,
+        "risk_lift": 1.04
+      },
+      {
+        "value": "Pedestrian",
+        "count": 1649,
+        "share_pct": 13.39,
+        "slight_count": 1394,
+        "serious_count": 228,
+        "fatal_count": 27,
+        "severe_or_fatal_pct": 15.46,
+        "fatal_pct": 1.64,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "Passenger",
+        "count": 1280,
+        "share_pct": 10.39,
+        "slight_count": 1086,
+        "serious_count": 182,
+        "fatal_count": 12,
+        "severe_or_fatal_pct": 15.16,
+        "fatal_pct": 0.94,
+        "risk_lift": 0.98
+      },
+      {
+        "value": "Unknown",
+        "count": 4443,
+        "share_pct": 36.08,
+        "slight_count": 3781,
+        "serious_count": 614,
+        "fatal_count": 48,
+        "severe_or_fatal_pct": 14.9,
+        "fatal_pct": 1.08,
+        "risk_lift": 0.97
+      }
+    ],
+    "Sex_of_casualty": [
+      {
+        "value": "Male",
+        "count": 5253,
+        "share_pct": 42.65,
+        "slight_count": 4404,
+        "serious_count": 768,
+        "fatal_count": 81,
+        "severe_or_fatal_pct": 16.16,
+        "fatal_pct": 1.54,
+        "risk_lift": 1.05
+      },
+      {
+        "value": "Unknown",
+        "count": 4443,
+        "share_pct": 36.08,
+        "slight_count": 3781,
+        "serious_count": 614,
+        "fatal_count": 48,
+        "severe_or_fatal_pct": 14.9,
+        "fatal_pct": 1.08,
+        "risk_lift": 0.97
+      },
+      {
+        "value": "Female",
+        "count": 2620,
+        "share_pct": 21.27,
+        "slight_count": 2230,
+        "serious_count": 361,
+        "fatal_count": 29,
+        "severe_or_fatal_pct": 14.89,
+        "fatal_pct": 1.11,
+        "risk_lift": 0.96
+      }
+    ],
+    "Age_band_of_casualty": [
+      {
+        "value": "5",
+        "count": 244,
+        "share_pct": 1.98,
+        "slight_count": 197,
+        "serious_count": 44,
+        "fatal_count": 3,
+        "severe_or_fatal_pct": 19.26,
+        "fatal_pct": 1.23,
+        "risk_lift": 1.25
+      },
+      {
+        "value": "18-30",
+        "count": 3145,
+        "share_pct": 25.54,
+        "slight_count": 2607,
+        "serious_count": 487,
+        "fatal_count": 51,
+        "severe_or_fatal_pct": 17.11,
+        "fatal_pct": 1.62,
+        "risk_lift": 1.11
+      },
+      {
+        "value": "31-50",
+        "count": 2455,
+        "share_pct": 19.93,
+        "slight_count": 2079,
+        "serious_count": 349,
+        "fatal_count": 27,
+        "severe_or_fatal_pct": 15.32,
+        "fatal_pct": 1.1,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "Unknown",
+        "count": 4443,
+        "share_pct": 36.08,
+        "slight_count": 3781,
+        "serious_count": 614,
+        "fatal_count": 48,
+        "severe_or_fatal_pct": 14.9,
+        "fatal_pct": 1.08,
+        "risk_lift": 0.97
+      },
+      {
+        "value": "Over 51",
+        "count": 994,
+        "share_pct": 8.07,
+        "slight_count": 855,
+        "serious_count": 123,
+        "fatal_count": 16,
+        "severe_or_fatal_pct": 13.98,
+        "fatal_pct": 1.61,
+        "risk_lift": 0.91
+      },
+      {
+        "value": "Under 18",
+        "count": 1035,
+        "share_pct": 8.4,
+        "slight_count": 896,
+        "serious_count": 126,
+        "fatal_count": 13,
+        "severe_or_fatal_pct": 13.43,
+        "fatal_pct": 1.26,
+        "risk_lift": 0.87
+      }
+    ],
+    "Work_of_casuality": [
+      {
+        "value": "Unemployed",
+        "count": 33,
+        "share_pct": 0.27,
+        "slight_count": 26,
+        "serious_count": 7,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 21.21,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.37
+      },
+      {
+        "value": "Student",
+        "count": 103,
+        "share_pct": 0.84,
+        "slight_count": 84,
+        "serious_count": 19,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 18.45,
+        "fatal_pct": 0.0,
+        "risk_lift": 1.2
+      },
+      {
+        "value": "Employee",
+        "count": 553,
+        "share_pct": 4.49,
+        "slight_count": 459,
+        "serious_count": 90,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 17.0,
+        "fatal_pct": 0.72,
+        "risk_lift": 1.1
+      },
+      {
+        "value": "Other",
+        "count": 463,
+        "share_pct": 3.76,
+        "slight_count": 387,
+        "serious_count": 71,
+        "fatal_count": 5,
+        "severe_or_fatal_pct": 16.41,
+        "fatal_pct": 1.08,
+        "risk_lift": 1.06
+      },
+      {
+        "value": "Unknown",
+        "count": 3217,
+        "share_pct": 26.12,
+        "slight_count": 2717,
+        "serious_count": 458,
+        "fatal_count": 42,
+        "severe_or_fatal_pct": 15.54,
+        "fatal_pct": 1.31,
+        "risk_lift": 1.01
+      },
+      {
+        "value": "Driver",
+        "count": 5903,
+        "share_pct": 47.93,
+        "slight_count": 4999,
+        "serious_count": 824,
+        "fatal_count": 80,
+        "severe_or_fatal_pct": 15.31,
+        "fatal_pct": 1.36,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "Self-employed",
+        "count": 2044,
+        "share_pct": 16.6,
+        "slight_count": 1743,
+        "serious_count": 274,
+        "fatal_count": 27,
+        "severe_or_fatal_pct": 14.73,
+        "fatal_pct": 1.32,
+        "risk_lift": 0.95
+      }
+    ],
+    "Fitness_of_casuality": [
+      {
+        "value": "Normal",
+        "count": 9627,
+        "share_pct": 78.17,
+        "slight_count": 8136,
+        "serious_count": 1365,
+        "fatal_count": 126,
+        "severe_or_fatal_pct": 15.49,
+        "fatal_pct": 1.31,
+        "risk_lift": 1.0
+      },
+      {
+        "value": "Unknown",
+        "count": 2635,
+        "share_pct": 21.39,
+        "slight_count": 2235,
+        "serious_count": 369,
+        "fatal_count": 31,
+        "severe_or_fatal_pct": 15.18,
+        "fatal_pct": 1.18,
+        "risk_lift": 0.98
+      }
+    ],
+    "Pedestrian_movement": [
+      {
+        "value": "Crossing from driver's nearside",
+        "count": 140,
+        "share_pct": 1.14,
+        "slight_count": 111,
+        "serious_count": 28,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 20.71,
+        "fatal_pct": 0.71,
+        "risk_lift": 1.34
+      },
+      {
+        "value": "Crossing from nearside - masked by parked or stationary vehicle",
+        "count": 337,
+        "share_pct": 2.74,
+        "slight_count": 279,
+        "serious_count": 51,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 17.21,
+        "fatal_pct": 2.08,
+        "risk_lift": 1.12
+      },
+      {
+        "value": "Unknown or other",
+        "count": 293,
+        "share_pct": 2.38,
+        "slight_count": 246,
+        "serious_count": 40,
+        "fatal_count": 7,
+        "severe_or_fatal_pct": 16.04,
+        "fatal_pct": 2.39,
+        "risk_lift": 1.04
+      },
+      {
+        "value": "Not a Pedestrian",
+        "count": 11390,
+        "share_pct": 92.48,
+        "slight_count": 9642,
+        "serious_count": 1606,
+        "fatal_count": 142,
+        "severe_or_fatal_pct": 15.35,
+        "fatal_pct": 1.25,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "Crossing from offside - masked by parked or stationary vehicle",
+        "count": 72,
+        "share_pct": 0.58,
+        "slight_count": 61,
+        "serious_count": 10,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 15.28,
+        "fatal_pct": 1.39,
+        "risk_lift": 0.99
+      },
+      {
+        "value": "In carriageway, stationary - not crossing (standing or playing)",
+        "count": 46,
+        "share_pct": 0.37,
+        "slight_count": 41,
+        "serious_count": 5,
+        "fatal_count": 0,
+        "severe_or_fatal_pct": 10.87,
+        "fatal_pct": 0.0,
+        "risk_lift": 0.7
+      }
+    ],
+    "Cause_of_accident": [
+      {
+        "value": "Overspeed",
+        "count": 61,
+        "share_pct": 0.5,
+        "slight_count": 45,
+        "serious_count": 15,
+        "fatal_count": 1,
+        "severe_or_fatal_pct": 26.23,
+        "fatal_pct": 1.64,
+        "risk_lift": 1.7
+      },
+      {
+        "value": "Overloading",
+        "count": 59,
+        "share_pct": 0.48,
+        "slight_count": 47,
+        "serious_count": 10,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 20.34,
+        "fatal_pct": 3.39,
+        "risk_lift": 1.32
+      },
+      {
+        "value": "Driving to the left",
+        "count": 284,
+        "share_pct": 2.31,
+        "slight_count": 227,
+        "serious_count": 53,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 20.07,
+        "fatal_pct": 1.41,
+        "risk_lift": 1.3
+      },
+      {
+        "value": "Driving at high speed",
+        "count": 174,
+        "share_pct": 1.41,
+        "slight_count": 141,
+        "serious_count": 31,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 18.97,
+        "fatal_pct": 1.15,
+        "risk_lift": 1.23
+      },
+      {
+        "value": "Overtaking",
+        "count": 430,
+        "share_pct": 3.49,
+        "slight_count": 351,
+        "serious_count": 75,
+        "fatal_count": 4,
+        "severe_or_fatal_pct": 18.37,
+        "fatal_pct": 0.93,
+        "risk_lift": 1.19
+      },
+      {
+        "value": "Overturning",
+        "count": 149,
+        "share_pct": 1.21,
+        "slight_count": 124,
+        "serious_count": 23,
+        "fatal_count": 2,
+        "severe_or_fatal_pct": 16.78,
+        "fatal_pct": 1.34,
+        "risk_lift": 1.09
+      },
+      {
+        "value": "Moving Backward",
+        "count": 1137,
+        "share_pct": 9.23,
+        "slight_count": 949,
+        "serious_count": 162,
+        "fatal_count": 26,
+        "severe_or_fatal_pct": 16.53,
+        "fatal_pct": 2.29,
+        "risk_lift": 1.07
+      },
+      {
+        "value": "Driving carelessly",
+        "count": 1402,
+        "share_pct": 11.38,
+        "slight_count": 1171,
+        "serious_count": 209,
+        "fatal_count": 22,
+        "severe_or_fatal_pct": 16.48,
+        "fatal_pct": 1.57,
+        "risk_lift": 1.07
+      }
+    ],
+    "Hour": [
+      {
+        "value": "Late Night (00-05)",
+        "count": 675,
+        "share_pct": 5.48,
+        "slight_count": 539,
+        "serious_count": 119,
+        "fatal_count": 17,
+        "severe_or_fatal_pct": 20.15,
+        "fatal_pct": 2.52,
+        "risk_lift": 1.31
+      },
+      {
+        "value": "Night (20-23)",
+        "count": 1616,
+        "share_pct": 13.12,
+        "slight_count": 1296,
+        "serious_count": 277,
+        "fatal_count": 43,
+        "severe_or_fatal_pct": 19.8,
+        "fatal_pct": 2.66,
+        "risk_lift": 1.28
+      },
+      {
+        "value": "Daytime (10-15)",
+        "count": 4079,
+        "share_pct": 33.12,
+        "slight_count": 3488,
+        "serious_count": 556,
+        "fatal_count": 35,
+        "severe_or_fatal_pct": 14.49,
+        "fatal_pct": 0.86,
+        "risk_lift": 0.94
+      },
+      {
+        "value": "Morning Rush (06-09)",
+        "count": 2133,
+        "share_pct": 17.32,
+        "slight_count": 1825,
+        "serious_count": 295,
+        "fatal_count": 13,
+        "severe_or_fatal_pct": 14.44,
+        "fatal_pct": 0.61,
+        "risk_lift": 0.94
+      },
+      {
+        "value": "Evening Rush (16-19)",
+        "count": 3813,
+        "share_pct": 30.96,
+        "slight_count": 3267,
+        "serious_count": 496,
+        "fatal_count": 50,
+        "severe_or_fatal_pct": 14.32,
+        "fatal_pct": 1.31,
+        "risk_lift": 0.93
+      }
+    ],
+    "Time_of_day": [
+      {
+        "value": "Late Night (00-05)",
+        "count": 675,
+        "share_pct": 5.48,
+        "slight_count": 539,
+        "serious_count": 119,
+        "fatal_count": 17,
+        "severe_or_fatal_pct": 20.15,
+        "fatal_pct": 2.52,
+        "risk_lift": 1.31
+      },
+      {
+        "value": "Night (20-23)",
+        "count": 1616,
+        "share_pct": 13.12,
+        "slight_count": 1296,
+        "serious_count": 277,
+        "fatal_count": 43,
+        "severe_or_fatal_pct": 19.8,
+        "fatal_pct": 2.66,
+        "risk_lift": 1.28
+      },
+      {
+        "value": "Daytime (10-15)",
+        "count": 4079,
+        "share_pct": 33.12,
+        "slight_count": 3488,
+        "serious_count": 556,
+        "fatal_count": 35,
+        "severe_or_fatal_pct": 14.49,
+        "fatal_pct": 0.86,
+        "risk_lift": 0.94
+      },
+      {
+        "value": "Morning Rush (06-09)",
+        "count": 2133,
+        "share_pct": 17.32,
+        "slight_count": 1825,
+        "serious_count": 295,
+        "fatal_count": 13,
+        "severe_or_fatal_pct": 14.44,
+        "fatal_pct": 0.61,
+        "risk_lift": 0.94
+      },
+      {
+        "value": "Evening Rush (16-19)",
+        "count": 3813,
+        "share_pct": 30.96,
+        "slight_count": 3267,
+        "serious_count": 496,
+        "fatal_count": 50,
+        "severe_or_fatal_pct": 14.32,
+        "fatal_pct": 1.31,
+        "risk_lift": 0.93
+      }
+    ],
+    "Is_weekend": [
+      {
+        "value": "Yes",
+        "count": 3133,
+        "share_pct": 25.44,
+        "slight_count": 2626,
+        "serious_count": 435,
+        "fatal_count": 72,
+        "severe_or_fatal_pct": 16.18,
+        "fatal_pct": 2.3,
+        "risk_lift": 1.05
+      },
+      {
+        "value": "No",
+        "count": 9183,
+        "share_pct": 74.56,
+        "slight_count": 7789,
+        "serious_count": 1308,
+        "fatal_count": 86,
+        "severe_or_fatal_pct": 15.18,
+        "fatal_pct": 0.94,
+        "risk_lift": 0.98
+      }
+    ]
+  },
+  "high_risk_combinations": [
+    {
+      "factor_a": "Primary Contributing Cause",
+      "value_a": "Driving to the left",
+      "factor_b": "Vehicles Involved",
+      "value_b": "1",
+      "records": 44,
+      "severe_or_fatal_pct": 45.45,
+      "risk_lift": 2.94
+    },
+    {
+      "factor_a": "Collision Type",
+      "value_a": "Collision with pedestrians",
+      "factor_b": "Vehicles Involved",
+      "value_b": "1",
+      "records": 159,
+      "severe_or_fatal_pct": 40.88,
+      "risk_lift": 2.65
+    },
+    {
+      "factor_a": "Time of Day",
+      "value_a": "Night (20-23)",
+      "factor_b": "Vehicles Involved",
+      "value_b": "1",
+      "records": 286,
+      "severe_or_fatal_pct": 37.76,
+      "risk_lift": 2.45
+    },
+    {
+      "factor_a": "Lighting Conditions",
+      "value_a": "Darkness - no lighting",
+      "factor_b": "Weather",
+      "value_b": "Normal",
+      "records": 115,
+      "severe_or_fatal_pct": 36.52,
+      "risk_lift": 2.37
+    },
+    {
+      "factor_a": "Time of Day",
+      "value_a": "Late Night (00-05)",
+      "factor_b": "Vehicles Involved",
+      "value_b": "1",
+      "records": 152,
+      "severe_or_fatal_pct": 36.18,
+      "risk_lift": 2.34
+    },
+    {
+      "factor_a": "Road Surface Condition",
+      "value_a": "Wet or damp",
+      "factor_b": "Junction Type",
+      "value_b": "O Shape",
+      "records": 51,
+      "severe_or_fatal_pct": 35.29,
+      "risk_lift": 2.29
+    },
+    {
+      "factor_a": "Driving Experience",
+      "value_a": "2-5yr",
+      "factor_b": "Lighting Conditions",
+      "value_b": "Darkness - no lighting",
+      "records": 46,
+      "severe_or_fatal_pct": 34.78,
+      "risk_lift": 2.25
+    },
+    {
+      "factor_a": "Primary Contributing Cause",
+      "value_a": "Driving under the influence of drugs",
+      "factor_b": "Vehicles Involved",
+      "value_b": "1",
+      "records": 45,
+      "severe_or_fatal_pct": 33.33,
+      "risk_lift": 2.16
+    }
+  ],
+  "key_findings": [
+    "Across 12,316 real police accident records, 15.4% resulted in Serious or Fatal injuries (1.28% Fatal).",
+    "Vehicles Involved is a top severity driver (score 84.6/100): '1' carries 28.16% severe/fatal risk (1.82x baseline) vs 12.38% for '4+'.",
+    "People Injured / Casualties is a top severity driver (score 80.6/100): '4+' carries 21.53% severe/fatal risk (1.39x baseline) vs 14.15% for '2'.",
+    "Hour of Crash (0-23) is a top severity driver (score 46.1/100): 'Late Night (00-05)' carries 20.15% severe/fatal risk (1.31x baseline) vs 14.32% for 'Evening Rush (16-19)'.",
+    "Weekend is a top severity driver (score 42.9/100): 'Yes' carries 16.18% severe/fatal risk (1.05x baseline) vs 15.18% for 'No'.",
+    "Junction Type is a top severity driver (score 39.9/100): 'Other' carries 19.1% severe/fatal risk (1.24x baseline) vs 11.67% for 'T Shape'.",
+    "Strongest risk combination: Primary Contributing Cause = 'Driving to the left' + Vehicles Involved = '1' shows 45.45% severe/fatal rate (2.94x baseline across 44 crashes)."
+  ]
+}
